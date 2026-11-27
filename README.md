@@ -77,6 +77,26 @@ Priors p1=p2=1e-4, p12=1e-5; prior effect variance V=0.15 (sensitivity V=0.05–
 
 **Verdict:** mechanism supported, single-shared-allele claim rejected. Depression's signal and the CTTNBP2 adipose eQTL are the same causal variant; T2D and MDD converge on the same gene through different variants.
 
+## Methods audit — is attention all you need in biology?
+
+Companion preprint: [`paper/benchmark.pdf`](paper/benchmark.pdf). A leave-one-disease-out benchmark over 18 diseases and 18,340 genes (CTTNBP2 held out), with literature residualization and a permutation null.
+
+| Method | Raw mean Spearman | Literature-de-biased |
+|---|---:|---:|
+| Best single source (optimistic ceiling) | 0.154 | 0.177 |
+| Correlation-weighted co-association | 0.348 | 0.333 |
+| Ridge on 17 sources | 0.359 | 0.350 |
+| Truncated SVD + ridge | 0.341 | 0.329 |
+| Self-supervised attention (3 seeds) | **0.366** | n/a |
+| Literature score alone (6 diseases) | 0.275 | n/a |
+
+- Cross-disease signal is real: multi-disease methods reach ~2.3× the best single-source ceiling.
+- **Attention does not beat ridge** (Δρ=0.007, 12/18 wins, Wilcoxon p=0.18). It only reliably beats raw co-association (p=0.048). On the six literature-rich diseases it loses to ridge (0.335 vs 0.367).
+- Literature predicts genetic-score magnitude among genetically supported genes (ρ=0.275), but residualization retains 97.5% of ridge performance — so a non-literature signal survives.
+- CTTNBP2 is rank 1/530 on the T2D×MDD genetic product both raw and de-biased, **but the permutation null says that is not exceptional** (p=0.17 and p=0.067). The Open Targets ranking was uncalibrated; the claim rests on raw-GWAS colocalization, not the rank.
+
+Reproduce with `make benchmark` and `make audit`. The reusable controls are `src/cttnbp2/attention.py` and `src/cttnbp2/pleiotropy.py`; all 14 tests pass via `make test`.
+
 ## Boundary
 
 This is statistical genetics, not clinical validation. No brain eQTL was detected, FinnGen did not replicate at genome-wide significance, effect sizes are small, and no functional experiments were performed. The finding is a target-discovery lead, not a cure, a diagnostic test, or proof of biological causality.

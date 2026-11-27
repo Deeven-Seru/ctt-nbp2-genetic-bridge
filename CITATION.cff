@@ -23,6 +23,19 @@ keywords:
   - CTTNBP2
   - depression
   - type 2 diabetes
+  - pleiotropy
+  - benchmark
+  - model calibration
+references:
+  - type: article
+    title: "Baselines, bias and calibration: an audit of cross-disease genetic pleiotropy prediction from open gene-disease evidence"
+    authors:
+      - family-names: Seru
+        given-names: Deeven
+        email: deevenseru11@gmail.com
+    year: 2026
+    url: "https://github.com/Deeven-Seru/ctt-nbp2-genetic-bridge/blob/main/paper/benchmark.pdf"
+    notes: "Methods preprint; not peer reviewed."
 preferred-citation:
   type: article
   title: "Divergent causal variants converge on CTTNBP2 in type 2 diabetes and major depressive disorder"

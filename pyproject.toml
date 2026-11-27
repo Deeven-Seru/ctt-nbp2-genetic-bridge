@@ -34,6 +34,10 @@ dev = [
   "matplotlib",
   "pytest",
 ]
+ml = [
+  "scikit-learn>=1.4",
+  "torch>=2.0",
+]
 
 [project.urls]
 Homepage = "https://github.com/Deeven-Seru/ctt-nbp2-genetic-bridge"

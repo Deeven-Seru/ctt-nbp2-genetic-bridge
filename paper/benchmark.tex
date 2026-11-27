@@ -1,0 +1,289 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{url}
+
+\title{Baselines, bias and calibration: an audit of cross-disease genetic pleiotropy prediction from open gene--disease evidence}
+
+\author{Deeven Seru\textsuperscript{1}}
+\date{November 27, 2026}
+
+\begin{document}
+\sloppy
+\emergencystretch=2em
+\maketitle
+
+\begin{center}
+\textsuperscript{1}Independent researcher \quad $\cdot$ \quad
+Email: \url{deevenseru11@gmail.com}
+\end{center}
+
+\vspace{0.4em}
+\noindent\textbf{Preprint --- not peer reviewed. Methods and negative results.}
+
+\begin{abstract}
+Cross-disease gene prioritization is routinely presented as evidence of shared
+genetic architecture, but it is rarely benchmarked against trivial baselines or
+calibrated against a null. I assembled an open gene--disease evidence tensor
+(18{,}340 genes, 18 diseases, 10 evidence channels) and posed a leave-one-disease-out
+prediction task: recover a held-out gene's genetic-association score in one
+disease from its scores in the other 17. The task is not hard in absolute terms
+--- a correlation-weighted co-association baseline reaches mean Spearman
+$\rho=0.348$ --- but it is far harder than single-disease transfer ($\rho=0.154$).
+A two-layer self-supervised attention model reached $\rho=0.366$, a gain of
+$0.007$ over ordinary ridge regression that is not statistically significant
+(Wilcoxon $p=0.18$); it only reliably beat raw co-association ($p=0.048$).
+Literature scores predicted genetic-score magnitude among genetically supported
+genes ($\rho=0.275$), yet literature residualization removed only a small fraction
+of baseline performance, so a non-literature genetic signal survives. Finally,
+the gene \emph{CTTNBP2}, previously nominated by this project as a T2D--MDD bridge,
+was rank 1/530 on the T2D--MDD genetic product both before and after
+residualization --- but a permutation null shows that this rank is not exceptional
+($p=0.17$ and $p=0.067$). The practical result is a calibration standard: rank-based
+pleiotropy nominations from curated resources should not be treated as evidence
+without a null and a baseline suite. The transformer did not deliver a foundation
+result here; the audit did.
+\end{abstract}
+
+\section{Introduction}
+
+The attraction of cross-disease genetics is obvious: a gene implicated in two
+diseases looks like a shared node worth studying. The failure mode is equally
+obvious. Curated resources such as Open Targets aggregate evidence from many
+channels, of which literature is by far the most densely populated. A gene that
+is simply well studied can appear to ``bridge'' diseases. Moreover, a top-ranked
+gene is not the same thing as a surprising gene: with thousands of genes and
+extreme score tails, some gene will top any product score by construction.
+
+Two questions are therefore prior to any biological interpretation.
+(1) Does a learned model extract cross-disease signal beyond simple statistical
+baselines? (2) Is a nominated gene exceptional relative to a null that preserves
+the score marginals but destroys gene-level coupling? This paper answers both on
+public data and releases the code as an auditable control.
+
+\section{Data}
+
+Associations were taken from the Open Targets Genetics API for six diseases
+(Alzheimer's disease, type 2 diabetes, non-alcoholic fatty liver disease, major
+depressive disorder, Parkinson's disease, obesity) and a 12-disease background
+panel from the same resource. The union is 18 diseases and 18{,}340 unique genes.
+Ten channels were retained: literature, genetic association, animal model,
+RNA expression, clinical, affected pathway, genetic literature, somatic mutation,
+overall and novelty. A formatting detail mattered: primary deposits expose
+evidence in a nested \texttt{dts} object, whereas panel deposits expose the
+genetic scalar at top level. An initial tensor builder that read only the nested
+form silently dropped all 12 panel diseases; the corrected loader is covered by
+a regression test.
+
+\section{Methods}
+
+\subsection{Leave-one-disease-out task}
+
+For each target disease $d$, the genetic-association score of a gene is predicted
+from its scores in the other 17 diseases. Genes were split 80/20 into training and
+test sets (14{,}671 and 3{,}669 genes), and \emph{CTTNBP2} was forced into the test set
+so it is evaluated zero-shot. Evaluation is restricted to genes with a positive,
+observed genetic score in the target. Random seeds 7, 19 and 31 were used for the
+neural model.
+
+\subsection{Methods compared}
+
+\begin{enumerate}
+\item \textbf{Global mean}: mean training genetic score for the target.
+\item \textbf{Best single source}: the source disease with the highest training
+      Spearman correlation with the target. This is an optimistic single-source
+      ceiling, not a deployable model.
+\item \textbf{Co-association}: weighted average of source scores, with weights
+      equal to positive source--target training correlations.
+\item \textbf{Ridge}: linear regression on all 17 source scores ($\alpha=10$).
+\item \textbf{SVD}: five-component truncated SVD followed by ridge readout.
+\item \textbf{Attention}: a two-layer Transformer encoder over disease tokens,
+      with learned mask tokens and disease embeddings. It is pretrained directly
+      on the leave-one-disease-out objective: for each sampled gene one observed
+      disease is masked and the network recovers that disease's genetic score.
+      Predictions are averaged over three seeds.
+\end{enumerate}
+
+\subsection{Literature residualization and null calibration}
+
+For each disease, the genetic score $y$ is regressed on the literature score $x$
+over genes with $x>0$, giving residuals $y-(\hat a+\hat b x)$. All methods are then
+re-run on residuals to ask whether the signal is merely research attention.
+
+For a disease pair $(a,b)$ and gene $g$, the pleiotropy product is
+$P_g=\max(u_{ga},0)\cdot\max(u_{gb},0)$, where $u$ is either the raw or the
+residualized genetic score. The reported rank is computed among genes observed in
+both diseases. To calibrate it, one disease's scores are permuted across genes
+10{,}000 times, preserving both marginal distributions while destroying gene-level
+coupling, and the null distribution of the \emph{maximum} product is recorded. The
+empirical $p$-value is the fraction of null maxima exceeding the observed gene's
+score. This matters: a rank of 1 is only impressive if the null maximum is rarely
+that large.
+
+\section{Results}
+
+\subsection{Cross-disease signal is real but mostly linear}
+
+Table~\ref{tab:benchmark} reports mean Spearman correlations over all 18 diseases.
+Multi-disease methods reach $0.34$--$0.37$, roughly 2.3 times the best single-source
+ceiling of $0.154$. That is a real signal. But the ordering is unflattering to the
+architecture: attention ($0.366$) exceeds ridge ($0.359$) by only $0.0073$,
+with 12 wins in 18 targets and Wilcoxon $p=0.181$. Against co-association
+($0.348$) the difference is $0.0174$ with 13 wins and $p=0.048$. Restricted to the
+six literature-rich diseases, attention ($0.335$) actually loses to ridge ($0.367$).
+There is no evidence here that attention extracts structure a linear model misses.
+
+\begin{table}[ht]
+\centering
+\caption{Mean Spearman $\rho$ for leave-one-disease-out genetic-score prediction.
+``Raw'' uses deposited scores; ``de-biased'' uses literature residuals. The
+literature proxy is evaluated only in the six diseases with literature channels.}
+\label{tab:benchmark}
+\small
+\begin{tabular}{p{0.42\textwidth} p{0.16\textwidth} p{0.16\textwidth} p{0.16\textwidth}}
+\toprule
+Method & Raw & De-biased & $n$ targets \\
+\midrule
+Global mean & n/a & n/a & 18 \\
+Best single source & 0.154 & 0.177 & 18 \\
+Correlation-weighted co-association & 0.348 & 0.333 & 18 \\
+Ridge on 17 sources & 0.359 & 0.350 & 18 \\
+Truncated SVD ($k=5$) + ridge & 0.341 & 0.329 & 18 \\
+Self-supervised attention & \textbf{0.366} & n/a & 18 \\
+Literature score alone & 0.275 & n/a & 6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{The literature confound is real but does not erase the signal}
+
+Among genes with a positive genetic score, the target's literature score predicts
+that score with mean $\rho=0.275$ across six diseases --- research attention tracks
+apparent genetic strength. Across \emph{all} associated genes the relationship is
+weakly negative ($\rho$ from $-0.02$ to $-0.32$), because most literature-supported
+genes carry no genetic score; the two statements are compatible and differ only in
+denominator.
+
+Residualization therefore matters, but it is not fatal. Ridge falls from $0.359$
+to $0.350$ (97.5\% of performance retained) and co-association from $0.348$ to
+$0.333$ (95.7\%). A substantial cross-disease genetic signal is not just literature
+attention. Attention itself was not re-evaluated on residuals because its training
+objective used raw scores; reporting a de-biased attention number without retraining
+would be misleading.
+
+\subsection{Calibration kills the rank-1 claim}
+
+\begin{table}[ht]
+\setlength{\tabcolsep}{5pt}
+\footnotesize
+\begin{tabular}{p{0.34\textwidth} p{0.16\textwidth} p{0.16\textwidth}}
+\toprule
+Quantity & Raw & Literature-de-biased \\
+\midrule
+CTTNBP2 product score & 0.7371 & 0.6547 \\
+Rank among co-associated genes & 1 / 530 & 1 / 530 \\
+Permutation-calibrated $p$ & 0.174 & 0.067 \\
+95th percentile of null maximum & 0.798 & 0.662 \\
+\bottomrule
+\end{tabular}
+\caption{T2D--MDD pleiotropy product for \emph{CTTNBP2}, before and after
+literature residualization, with a gene-shuffle null ($10{,}000$ permutations).}
+\label{tab:audit}
+\end{table}
+
+\emph{CTTNBP2} ranks first on the T2D--MDD genetic product both raw and de-biased
+(Table~\ref{tab:audit}). Under the permutation null, however, the maximum product
+among 530 genes exceeds 0.7371 in 17.4\% of shuffles, and exceeds 0.6547 in 6.7\%.
+With extreme scores in both diseases, a top-ranked gene is expected. The rank is
+therefore not evidence by itself. Importantly, \emph{CTTNBP2} carries a positive
+genetic score in only 2 of the 18 diseases, so the T2D--MDD pair is its only
+evaluable pair; there is no across-panel replication of the ranking.
+
+This does not retract the biological claim made in the companion preprint. That
+claim rests on raw DIAGRAM and MDD GWAS summary statistics and canonical
+colocalization (MDD--adipose eQTL PPH4 $=0.942$), not on the Open Targets ranking.
+It does mean the original discovery ranking was uncalibrated and should not be
+cited as independent support.
+
+\section{Discussion}
+
+The result that matters is methodological. A curated gene--disease matrix contains
+real cross-disease signal: the best single disease explains about 15\% rank
+correlation, while even a transparent weighted average reaches 35\%. But the gap
+between a Transformer and a ridge regression is within noise, and a top-1 rank is
+not exceptional once the score tails are respected. Two cheap controls --- a
+baseline suite and a permutation null --- would have prevented both overclaims.
+
+This is the opposite of the ``attention is all you need'' pattern. The architecture
+is not the discovery; the calibration is. For biomedical knowledge graphs, where
+evidence channels are sparse, biased and unevenly populated, I would argue that
+rank calibration plus residualization is the reusable contribution, and that a
+neural model must earn its place against ridge before any biological story is
+attached to its weights or attention map. Earlier in this project, an attention
+map for \emph{CTTNBP2} looked striking at the 99.95th percentile until it was
+traced to the raw T2D$\times$MDD score product. That episode is the reason the null
+exists.
+
+Limitations: the evidence tensor is one curated resource at one time point; the
+split is a single 80/20 partition rather than cross-validation; the neural model
+was trained on raw scores only; and the permutation null tests rank exceptionality,
+not causal pleiotropy. The task is prediction, not biological validation.
+
+\section{Conclusion}
+
+Cross-disease genetic prediction works, mostly linearly, and survives literature
+de-biasing. Self-supervised attention adds no significant gain over ridge on this
+data. A rank-1 pleiotropy nomination fails permutation calibration. The reusable
+output is a four-part audit --- baseline suite, literature residualization,
+permutation null, and explicit separation of discovery from validation --- that
+should precede any cross-disease gene claim.
+
+\section{Data and code availability}
+
+All inputs are public Open Targets resources. The reusable modules are
+\texttt{src/cttnbp2/attention.py} and \texttt{src/cttnbp2/pleiotropy.py}; the
+experiments are \texttt{scripts/run\_pleiotropy\_benchmark.py} and
+\texttt{scripts/run\_confound\_audit.py}; numerical outputs are in
+\texttt{results/attention/}. Repository:
+\url{https://github.com/Deeven-Seru/ctt-nbp2-genetic-bridge}. Reproduce with
+\texttt{make benchmark} and \texttt{make audit}.
+
+\section{Author contributions and declarations}
+
+Deeven Seru designed the study, implemented the software, ran the analyses and
+wrote the manuscript. No external funding was received. The author declares no
+competing interests.
+
+\section{Acknowledgements}
+
+The author thanks Open Targets for making its evidence API public, and the
+maintainers of NumPy, SciPy, scikit-learn and PyTorch.
+
+\begin{thebibliography}{99}
+
+\bibitem{opentargets} Open Targets Genetics. \url{https://genetics.opentargets.org}.
+
+\bibitem{vaswani2017} Vaswani A et al. Attention is all you need. \emph{NeurIPS}. 2017.
+
+\bibitem{devlin2019} Devlin J, Chang MW, Lee K, Toutanova K. BERT: Pre-training of
+deep bidirectional Transformers for language understanding. \emph{NAACL}. 2019.
+
+\bibitem{he2022} He K et al. Masked autoencoders are scalable vision learners.
+\emph{CVPR}. 2022.
+
+\bibitem{giambartolomei2014} Giambartolomei C et al. Bayesian test for colocalisation
+between pairs of genetic association studies using summary statistics.
+\emph{PLoS Genetics}. 2014;10(4):e1004284.
+
+\bibitem{seru2026} Seru D. Divergent causal variants converge on \emph{CTTNBP2} in
+type 2 diabetes and major depressive disorder. Companion preprint, 2026.
+\url{https://github.com/Deeven-Seru/ctt-nbp2-genetic-bridge/blob/main/paper/paper.pdf}.
+
+\end{thebibliography}
+
+\end{document}

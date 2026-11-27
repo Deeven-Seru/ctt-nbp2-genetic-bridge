@@ -1,0 +1,1734 @@
+{
+  "task": "leave-one-disease-out genetic-score prediction",
+  "n_genes": 18340,
+  "n_train": 14671,
+  "n_test": 3669,
+  "seeds": [
+    7,
+    19,
+    31
+  ],
+  "gene_of_interest": "CTTNBP2",
+  "final_losses": {
+    "7": 0.011325395666062832,
+    "19": 0.03945315629243851,
+    "31": 0.017155855894088745
+  },
+  "summary": {
+    "raw__best_single_source": {
+      "mean_spearman": 0.154405362978415,
+      "median_spearman": 0.1281216728025001,
+      "n_targets": 18
+    },
+    "raw__coassociation": {
+      "mean_spearman": 0.3484893545974541,
+      "median_spearman": 0.35728934299650805,
+      "n_targets": 18
+    },
+    "raw__ridge": {
+      "mean_spearman": 0.3585973081232398,
+      "median_spearman": 0.3771635854827039,
+      "n_targets": 18
+    },
+    "raw__svd_lowrank": {
+      "mean_spearman": 0.3411837874809191,
+      "median_spearman": 0.36707042703595705,
+      "n_targets": 18
+    },
+    "raw__attention": {
+      "mean_spearman": 0.3658741869199902,
+      "median_spearman": 0.3910209909134914,
+      "n_targets": 18
+    },
+    "raw__literature_proxy": {
+      "mean_spearman": 0.2753396316723212,
+      "median_spearman": 0.29483921288672266,
+      "n_targets": 6
+    },
+    "debiased__best_single_source": {
+      "mean_spearman": 0.1767509066099466,
+      "median_spearman": 0.15386996799414254,
+      "n_targets": 18
+    },
+    "debiased__coassociation": {
+      "mean_spearman": 0.3325647890494186,
+      "median_spearman": 0.3371228869540327,
+      "n_targets": 18
+    },
+    "debiased__ridge": {
+      "mean_spearman": 0.34979777871255285,
+      "median_spearman": 0.3710194069063197,
+      "n_targets": 18
+    },
+    "debiased__svd_lowrank": {
+      "mean_spearman": 0.3288747294126911,
+      "median_spearman": 0.3499913533096696,
+      "n_targets": 18
+    },
+    "raw__global_mean__wins": 0,
+    "raw__best_single_source__wins": 0,
+    "raw__coassociation__wins": 0,
+    "raw__ridge__wins": 0,
+    "raw__svd_lowrank__wins": 0,
+    "raw__attention__wins": 0,
+    "raw__literature_proxy__wins": 0
+  },
+  "results": [
+    {
+      "target": "Alzheimer disease",
+      "raw": {
+        "target": "Alzheimer disease",
+        "status": "ok",
+        "n_evaluated": 436,
+        "n_train": 1741,
+        "best_source": "type 1 diabetes mellitus",
+        "best_source_train_rho": 0.40196296169747503,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.18484585576186174,
+            "cttbp2_prediction": 0.19859515130519867,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.016031424552459577,
+            "rmse": 0.2604045271873474,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 90.82568807339449
+          },
+          "coassociation": {
+            "spearman": 0.21113256183263882,
+            "rmse": 0.23064456004063752,
+            "cttbp2_prediction": 0.11570709103070874,
+            "cttbp2_percentile": 90.59633027522935
+          },
+          "ridge": {
+            "spearman": 0.2108997561303807,
+            "rmse": 0.17630982398986816,
+            "cttbp2_prediction": 0.2371511459350586,
+            "cttbp2_percentile": 84.17431192660551
+          },
+          "svd_lowrank": {
+            "spearman": 0.20681535230368195,
+            "rmse": 0.1768636405467987,
+            "cttbp2_prediction": 0.2561294436454773,
+            "cttbp2_percentile": 89.6788990825688
+          },
+          "attention": {
+            "spearman": 0.14745596573706385,
+            "rmse": 0.22827373445034027,
+            "cttbp2_prediction": 0.08244950324296951,
+            "cttbp2_percentile": 92.66055045871559
+          },
+          "literature_proxy": {
+            "spearman": 0.2020468854021939,
+            "rmse": 0.2531002446246786,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 31.422018348623855
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.1819641479731898,
+            "cttbp2_prediction": 0.17224621772766113,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.021986898763275635,
+            "rmse": 0.24848806858062744,
+            "cttbp2_prediction": -0.010955305770039558,
+            "cttbp2_percentile": 90.82568807339449
+          },
+          "coassociation": {
+            "spearman": 0.20562744875971578,
+            "rmse": 0.2270952108645237,
+            "cttbp2_prediction": -0.00222025444837388,
+            "cttbp2_percentile": 58.02752293577982
+          },
+          "ridge": {
+            "spearman": 0.17553674301349478,
+            "rmse": 0.17416881024837494,
+            "cttbp2_prediction": 0.20591691136360168,
+            "cttbp2_percentile": 83.02752293577981
+          },
+          "svd_lowrank": {
+            "spearman": 0.18074623119793326,
+            "rmse": 0.17454397678375244,
+            "cttbp2_prediction": 0.22304585576057434,
+            "cttbp2_percentile": 88.76146788990825
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "type 2 diabetes mellitus",
+      "raw": {
+        "target": "type 2 diabetes mellitus",
+        "status": "ok",
+        "n_evaluated": 753,
+        "n_train": 2941,
+        "best_source": "non-alcoholic fatty liver disease",
+        "best_source_train_rho": 0.6630786548473336,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.23816694926502316,
+            "cttbp2_prediction": 0.27076247334480286,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.11354353198548986,
+            "rmse": 0.346754789352417,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 92.69588313413014
+          },
+          "coassociation": {
+            "spearman": 0.391329117722585,
+            "rmse": 0.31695719970114045,
+            "cttbp2_prediction": 0.0643322087152993,
+            "cttbp2_percentile": 77.29083665338645
+          },
+          "ridge": {
+            "spearman": 0.40443673308831,
+            "rmse": 0.2098391205072403,
+            "cttbp2_prediction": 0.24669696390628815,
+            "cttbp2_percentile": 53.51925630810093
+          },
+          "svd_lowrank": {
+            "spearman": 0.3677796084229544,
+            "rmse": 0.21557188034057617,
+            "cttbp2_prediction": 0.28375598788261414,
+            "cttbp2_percentile": 68.52589641434263
+          },
+          "attention": {
+            "spearman": 0.3848298915114689,
+            "rmse": 0.24120274186134338,
+            "cttbp2_prediction": 0.2220044881105423,
+            "cttbp2_percentile": 82.60292164674635
+          },
+          "literature_proxy": {
+            "spearman": 0.2657250012568069,
+            "rmse": 0.3052992262303908,
+            "cttbp2_prediction": 0.030396539717912674,
+            "cttbp2_percentile": 59.09694555112882
+          }
+        },
+        "cttbp2_true": 0.8205762505531311
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.2314318327647748,
+            "cttbp2_prediction": 0.1953805685043335,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.14123851827072,
+            "rmse": 0.2961369752883911,
+            "cttbp2_prediction": -0.013452197425067425,
+            "cttbp2_percentile": 89.7742363877822
+          },
+          "coassociation": {
+            "spearman": 0.3210788582192029,
+            "rmse": 0.27778203524917,
+            "cttbp2_prediction": -0.008980685162444237,
+            "cttbp2_percentile": 41.168658698539176
+          },
+          "ridge": {
+            "spearman": 0.3682667169390931,
+            "rmse": 0.20648495852947235,
+            "cttbp2_prediction": 0.18163004517555237,
+            "cttbp2_percentile": 58.16733067729084
+          },
+          "svd_lowrank": {
+            "spearman": 0.3354374900550018,
+            "rmse": 0.21136586368083954,
+            "cttbp2_prediction": 0.21604247391223907,
+            "cttbp2_percentile": 72.37715803452855
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "non-alcoholic fatty liver disease",
+      "raw": {
+        "target": "non-alcoholic fatty liver disease",
+        "status": "ok",
+        "n_evaluated": 78,
+        "n_train": 297,
+        "best_source": "type 2 diabetes mellitus",
+        "best_source_train_rho": 0.6630786548473336,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.22364820618492093,
+            "cttbp2_prediction": 0.21763436496257782,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.4035718971807441,
+            "rmse": 0.2647254765033722,
+            "cttbp2_prediction": 0.8205762505531311,
+            "cttbp2_percentile": 96.15384615384616
+          },
+          "coassociation": {
+            "spearman": 0.530239715492578,
+            "rmse": 0.2580030830917011,
+            "cttbp2_prediction": 0.15478677567643573,
+            "cttbp2_percentile": 79.48717948717949
+          },
+          "ridge": {
+            "spearman": 0.5119248669957002,
+            "rmse": 0.18488720059394836,
+            "cttbp2_prediction": 0.35222867131233215,
+            "cttbp2_percentile": 89.74358974358975
+          },
+          "svd_lowrank": {
+            "spearman": 0.4850260689622146,
+            "rmse": 0.1959204524755478,
+            "cttbp2_prediction": 0.322802871465683,
+            "cttbp2_percentile": 80.76923076923077
+          },
+          "attention": {
+            "spearman": 0.5027251229782875,
+            "rmse": 0.2836458086967468,
+            "cttbp2_prediction": 0.08409342914819717,
+            "cttbp2_percentile": 71.7948717948718
+          },
+          "literature_proxy": {
+            "spearman": 0.3437406082096228,
+            "rmse": 0.27057697735429825,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 48.717948717948715
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.2208240340413112,
+            "cttbp2_prediction": 0.21058937907218933,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.27122135368917855,
+            "rmse": 0.29468244314193726,
+            "cttbp2_prediction": -0.027703721076250076,
+            "cttbp2_percentile": 62.82051282051282
+          },
+          "coassociation": {
+            "spearman": 0.5260941590055513,
+            "rmse": 0.27809457882932165,
+            "cttbp2_prediction": 0.06529212034298502,
+            "cttbp2_percentile": 66.66666666666666
+          },
+          "ridge": {
+            "spearman": 0.5239949923494227,
+            "rmse": 0.18416918814182281,
+            "cttbp2_prediction": 0.34520581364631653,
+            "cttbp2_percentile": 89.74358974358975
+          },
+          "svd_lowrank": {
+            "spearman": 0.48509718129971285,
+            "rmse": 0.19596967101097107,
+            "cttbp2_prediction": 0.3169856667518616,
+            "cttbp2_percentile": 80.76923076923077
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "major depressive disorder",
+      "raw": {
+        "target": "major depressive disorder",
+        "status": "ok",
+        "n_evaluated": 224,
+        "n_train": 1053,
+        "best_source": "bipolar disorder",
+        "best_source_train_rho": 0.7490643346074765,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.23317241643467976,
+            "cttbp2_prediction": 0.23849782347679138,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.2679564278623256,
+            "rmse": 0.2960277795791626,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 70.08928571428571
+          },
+          "coassociation": {
+            "spearman": 0.468928514218412,
+            "rmse": 0.28819609515559863,
+            "cttbp2_prediction": 0.05389860502649096,
+            "cttbp2_percentile": 52.67857142857143
+          },
+          "ridge": {
+            "spearman": 0.449016468595098,
+            "rmse": 0.2007370889186859,
+            "cttbp2_prediction": 0.23576559126377106,
+            "cttbp2_percentile": 61.16071428571429
+          },
+          "svd_lowrank": {
+            "spearman": 0.4542307906855888,
+            "rmse": 0.2089448720216751,
+            "cttbp2_prediction": 0.2709794044494629,
+            "cttbp2_percentile": 72.32142857142857
+          },
+          "attention": {
+            "spearman": 0.4574444828720076,
+            "rmse": 0.24747544527053833,
+            "cttbp2_prediction": 0.12814782559871674,
+            "cttbp2_percentile": 69.64285714285714
+          },
+          "literature_proxy": {
+            "spearman": 0.32395342451663833,
+            "rmse": 0.30875745004664745,
+            "cttbp2_prediction": 0.10216614603996277,
+            "cttbp2_percentile": 83.92857142857143
+          }
+        },
+        "cttbp2_true": 0.8983092904090881
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.23117458162789095,
+            "cttbp2_prediction": 0.20990155637264252,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.26751735173102936,
+            "rmse": 0.28506144881248474,
+            "cttbp2_prediction": -0.010899131186306477,
+            "cttbp2_percentile": 70.08928571428571
+          },
+          "coassociation": {
+            "spearman": 0.44212608893546623,
+            "rmse": 0.28263332400599595,
+            "cttbp2_prediction": 0.00604069602292423,
+            "cttbp2_percentile": 38.839285714285715
+          },
+          "ridge": {
+            "spearman": 0.442857356448141,
+            "rmse": 0.1998891979455948,
+            "cttbp2_prediction": 0.21040299534797668,
+            "cttbp2_percentile": 63.39285714285714
+          },
+          "svd_lowrank": {
+            "spearman": 0.4351570491610305,
+            "rmse": 0.20946486294269562,
+            "cttbp2_prediction": 0.2583833634853363,
+            "cttbp2_percentile": 76.33928571428571
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "Parkinson disease",
+      "raw": {
+        "target": "Parkinson disease",
+        "status": "ok",
+        "n_evaluated": 119,
+        "n_train": 474,
+        "best_source": "inflammatory bowel disease",
+        "best_source_train_rho": 0.5155648362629234,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.2450132468380036,
+            "cttbp2_prediction": 0.26040852069854736,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.11829111051686554,
+            "rmse": 0.366038054227829,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 85.71428571428571
+          },
+          "coassociation": {
+            "spearman": 0.11383990316863055,
+            "rmse": 0.34895266494524574,
+            "cttbp2_prediction": 0.11910007947761099,
+            "cttbp2_percentile": 90.75630252100841
+          },
+          "ridge": {
+            "spearman": 0.17418158150904867,
+            "rmse": 0.24288538098335266,
+            "cttbp2_prediction": 0.30570074915885925,
+            "cttbp2_percentile": 91.59663865546219
+          },
+          "svd_lowrank": {
+            "spearman": 0.12803440178045805,
+            "rmse": 0.24181534349918365,
+            "cttbp2_prediction": 0.3525971472263336,
+            "cttbp2_percentile": 99.15966386554622
+          },
+          "attention": {
+            "spearman": 0.06996941286270889,
+            "rmse": 0.354241281747818,
+            "cttbp2_prediction": 0.08994234353303909,
+            "cttbp2_percentile": 97.47899159663865
+          },
+          "literature_proxy": {
+            "spearman": 0.38677107278722395,
+            "rmse": 0.28195300180762334,
+            "cttbp2_prediction": 0.07751117646694183,
+            "cttbp2_percentile": 57.98319327731093
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.23505359955501898,
+            "cttbp2_prediction": 0.24371938407421112,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.1182965409409267,
+            "rmse": 0.36724981665611267,
+            "cttbp2_prediction": -0.027054129168391228,
+            "cttbp2_percentile": 85.71428571428571
+          },
+          "coassociation": {
+            "spearman": 0.11339484327066839,
+            "rmse": 0.35313740002753935,
+            "cttbp2_prediction": 0.0018940631798484854,
+            "cttbp2_percentile": 60.50420168067227
+          },
+          "ridge": {
+            "spearman": 0.1401306091091588,
+            "rmse": 0.2337450534105301,
+            "cttbp2_prediction": 0.28786221146583557,
+            "cttbp2_percentile": 92.43697478991596
+          },
+          "svd_lowrank": {
+            "spearman": 0.08924718165147015,
+            "rmse": 0.23286741971969604,
+            "cttbp2_prediction": 0.3319462835788727,
+            "cttbp2_percentile": 99.15966386554622
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "obesity",
+      "raw": {
+        "target": "obesity",
+        "status": "ok",
+        "n_evaluated": 445,
+        "n_train": 1871,
+        "best_source": "major depressive disorder",
+        "best_source_train_rho": 0.5033227340354154,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.20408773966476568,
+            "cttbp2_prediction": 0.2344154566526413,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.17389831164068476,
+            "rmse": 0.28757941722869873,
+            "cttbp2_prediction": 0.8983092904090881,
+            "cttbp2_percentile": 99.7752808988764
+          },
+          "coassociation": {
+            "spearman": 0.43127206527065,
+            "rmse": 0.2538280949577406,
+            "cttbp2_prediction": 0.14676550784337064,
+            "cttbp2_percentile": 89.8876404494382
+          },
+          "ridge": {
+            "spearman": 0.4531234946151334,
+            "rmse": 0.17530469596385956,
+            "cttbp2_prediction": 0.4644937515258789,
+            "cttbp2_percentile": 96.17977528089887
+          },
+          "svd_lowrank": {
+            "spearman": 0.4439802027532825,
+            "rmse": 0.17746074497699738,
+            "cttbp2_prediction": 0.42305463552474976,
+            "cttbp2_percentile": 93.25842696629213
+          },
+          "attention": {
+            "spearman": 0.44513447604927586,
+            "rmse": 0.22780872881412506,
+            "cttbp2_prediction": 0.45366331934928894,
+            "cttbp2_percentile": 99.10112359550561
+          },
+          "literature_proxy": {
+            "spearman": 0.12980079786144105,
+            "rmse": 0.285274709791731,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 45.84269662921348
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.2031837676314873,
+            "cttbp2_prediction": 0.19496047496795654,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.07890812682770279,
+            "rmse": 0.278524786233902,
+            "cttbp2_prediction": -0.010899131186306477,
+            "cttbp2_percentile": 86.96629213483146
+          },
+          "coassociation": {
+            "spearman": 0.4202806127049208,
+            "rmse": 0.24507956804041342,
+            "cttbp2_prediction": 0.046367045989778304,
+            "cttbp2_percentile": 70.33707865168539
+          },
+          "ridge": {
+            "spearman": 0.4550546187201875,
+            "rmse": 0.1751706451177597,
+            "cttbp2_prediction": 0.4177565574645996,
+            "cttbp2_percentile": 96.17977528089887
+          },
+          "svd_lowrank": {
+            "spearman": 0.4444701670170938,
+            "rmse": 0.17707423865795135,
+            "cttbp2_prediction": 0.38612934947013855,
+            "cttbp2_percentile": 93.93258426966293
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "schizophrenia",
+      "raw": {
+        "target": "schizophrenia",
+        "status": "ok",
+        "n_evaluated": 351,
+        "n_train": 1480,
+        "best_source": "bipolar disorder",
+        "best_source_train_rho": 0.6554331569410516,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.21824861709803614,
+            "cttbp2_prediction": 0.23532727360725403,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.22677546049914268,
+            "rmse": 0.2721494138240814,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 76.92307692307693
+          },
+          "coassociation": {
+            "spearman": 0.3972184318409888,
+            "rmse": 0.26462595337449357,
+            "cttbp2_prediction": 0.14027523265762876,
+            "cttbp2_percentile": 87.74928774928775
+          },
+          "ridge": {
+            "spearman": 0.42054677615768243,
+            "rmse": 0.18631765246391296,
+            "cttbp2_prediction": 0.3813880383968353,
+            "cttbp2_percentile": 90.31339031339031
+          },
+          "svd_lowrank": {
+            "spearman": 0.3663612456489598,
+            "rmse": 0.20073935389518738,
+            "cttbp2_prediction": 0.3099711835384369,
+            "cttbp2_percentile": 86.6096866096866
+          },
+          "attention": {
+            "spearman": 0.4472181331109874,
+            "rmse": 0.18619194626808167,
+            "cttbp2_prediction": 0.42411425709724426,
+            "cttbp2_percentile": 88.31908831908832
+          },
+          "literature_proxy": {
+            "spearman": null,
+            "rmse": 0.32265747509918097,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 100.0
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.21824862197469735,
+            "cttbp2_prediction": 0.21158760786056519,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.22677546049914268,
+            "rmse": 0.2642449736595154,
+            "cttbp2_prediction": -0.010899131186306477,
+            "cttbp2_percentile": 76.92307692307693
+          },
+          "coassociation": {
+            "spearman": 0.37160461864799205,
+            "rmse": 0.267682024078559,
+            "cttbp2_prediction": 0.04968351130941593,
+            "cttbp2_percentile": 72.07977207977207
+          },
+          "ridge": {
+            "spearman": 0.4019564843705828,
+            "rmse": 0.18696202337741852,
+            "cttbp2_prediction": 0.3551027178764343,
+            "cttbp2_percentile": 89.45868945868945
+          },
+          "svd_lowrank": {
+            "spearman": 0.3395486763037397,
+            "rmse": 0.2019142359495163,
+            "cttbp2_prediction": 0.2988166809082031,
+            "cttbp2_percentile": 87.46438746438746
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "bipolar disorder",
+      "raw": {
+        "target": "bipolar disorder",
+        "status": "ok",
+        "n_evaluated": 171,
+        "n_train": 780,
+        "best_source": "major depressive disorder",
+        "best_source_train_rho": 0.7490643346074765,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.20566119247573514,
+            "cttbp2_prediction": 0.20500147342681885,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.38292404036293454,
+            "rmse": 0.23043961822986603,
+            "cttbp2_prediction": 0.8983092904090881,
+            "cttbp2_percentile": 99.41520467836257
+          },
+          "coassociation": {
+            "spearman": 0.361412163597348,
+            "rmse": 0.23405811007898936,
+            "cttbp2_prediction": 0.17485832662387538,
+            "cttbp2_percentile": 83.04093567251462
+          },
+          "ridge": {
+            "spearman": 0.4113850323676988,
+            "rmse": 0.1653929203748703,
+            "cttbp2_prediction": 0.36344289779663086,
+            "cttbp2_percentile": 88.30409356725146
+          },
+          "svd_lowrank": {
+            "spearman": 0.4026947291134108,
+            "rmse": 0.17299950122833252,
+            "cttbp2_prediction": 0.24042537808418274,
+            "cttbp2_percentile": 71.34502923976608
+          },
+          "attention": {
+            "spearman": 0.39937360501116,
+            "rmse": 0.1614147126674652,
+            "cttbp2_prediction": 0.5047150254249573,
+            "cttbp2_percentile": 94.15204678362574
+          },
+          "literature_proxy": {
+            "spearman": null,
+            "rmse": 0.3138160049617397,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 100.0
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.20566119390794718,
+            "cttbp2_prediction": 0.19410234689712524,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.34369637239456463,
+            "rmse": 0.23261943459510803,
+            "cttbp2_prediction": -0.02373964712023735,
+            "cttbp2_percentile": 52.63157894736842
+          },
+          "coassociation": {
+            "spearman": 0.3842929958936844,
+            "rmse": 0.24506987133550234,
+            "cttbp2_prediction": 0.08806651400681596,
+            "cttbp2_percentile": 72.51461988304094
+          },
+          "ridge": {
+            "spearman": 0.40860393116855065,
+            "rmse": 0.1656947135925293,
+            "cttbp2_prediction": 0.35455119609832764,
+            "cttbp2_percentile": 88.88888888888889
+          },
+          "svd_lowrank": {
+            "spearman": 0.39677202582379345,
+            "rmse": 0.17418520152568817,
+            "cttbp2_prediction": 0.23788408935070038,
+            "cttbp2_percentile": 72.51461988304094
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "coronary artery disease",
+      "raw": {
+        "target": "coronary artery disease",
+        "status": "ok",
+        "n_evaluated": 385,
+        "n_train": 1518,
+        "best_source": "non-alcoholic fatty liver disease",
+        "best_source_train_rho": 0.6183022361486968,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.2450645972822859,
+            "cttbp2_prediction": 0.2677478790283203,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.08951542892162119,
+            "rmse": 0.3586199879646301,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 92.46753246753246
+          },
+          "coassociation": {
+            "spearman": 0.4011223461071035,
+            "rmse": 0.3179200844883269,
+            "cttbp2_prediction": 0.11212071305008622,
+            "cttbp2_percentile": 83.8961038961039
+          },
+          "ridge": {
+            "spearman": 0.41372169996229424,
+            "rmse": 0.21088644862174988,
+            "cttbp2_prediction": 0.2681846618652344,
+            "cttbp2_percentile": 64.41558441558442
+          },
+          "svd_lowrank": {
+            "spearman": 0.38003464776421914,
+            "rmse": 0.22268494963645935,
+            "cttbp2_prediction": 0.3093690276145935,
+            "cttbp2_percentile": 77.92207792207793
+          },
+          "attention": {
+            "spearman": 0.45317874709922285,
+            "rmse": 0.20683953166007996,
+            "cttbp2_prediction": 0.43562743067741394,
+            "cttbp2_percentile": 87.53246753246754
+          },
+          "literature_proxy": {
+            "spearman": null,
+            "rmse": 0.37640674557413095,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 100.0
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.24506460245540165,
+            "cttbp2_prediction": 0.24004414677619934,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.20634746940372847,
+            "rmse": 0.3273850977420807,
+            "cttbp2_prediction": -0.013452197425067425,
+            "cttbp2_percentile": 83.11688311688312
+          },
+          "coassociation": {
+            "spearman": 0.37708208233292706,
+            "rmse": 0.31376087496218286,
+            "cttbp2_prediction": -0.0019956006030067033,
+            "cttbp2_percentile": 41.2987012987013
+          },
+          "ridge": {
+            "spearman": 0.41156126262817433,
+            "rmse": 0.2115388810634613,
+            "cttbp2_prediction": 0.23106704652309418,
+            "cttbp2_percentile": 62.857142857142854
+          },
+          "svd_lowrank": {
+            "spearman": 0.365743305421609,
+            "rmse": 0.2240670770406723,
+            "cttbp2_prediction": 0.2730962634086609,
+            "cttbp2_percentile": 76.62337662337663
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "hypertension",
+      "raw": {
+        "target": "hypertension",
+        "status": "ok",
+        "n_evaluated": 844,
+        "n_train": 3388,
+        "best_source": "coronary artery disease",
+        "best_source_train_rho": 0.4129032364586398,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.2252482952495608,
+            "cttbp2_prediction": 0.2558084726333618,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.13795223508813462,
+            "rmse": 0.3060373067855835,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 79.02843601895735
+          },
+          "coassociation": {
+            "spearman": 0.3862576312785611,
+            "rmse": 0.29537618113310554,
+            "cttbp2_prediction": 0.10762879296272433,
+            "cttbp2_percentile": 90.16587677725119
+          },
+          "ridge": {
+            "spearman": 0.3781689269935259,
+            "rmse": 0.20062272250652313,
+            "cttbp2_prediction": 0.3211233913898468,
+            "cttbp2_percentile": 83.0568720379147
+          },
+          "svd_lowrank": {
+            "spearman": 0.3760351706763122,
+            "rmse": 0.2015099972486496,
+            "cttbp2_prediction": 0.3461032509803772,
+            "cttbp2_percentile": 87.55924170616115
+          },
+          "attention": {
+            "spearman": 0.4019882272555323,
+            "rmse": 0.19912788271903992,
+            "cttbp2_prediction": 0.4149000346660614,
+            "cttbp2_percentile": 91.9431279620853
+          },
+          "literature_proxy": {
+            "spearman": null,
+            "rmse": 0.3376231865422062,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 100.0
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.2252482975179396,
+            "cttbp2_prediction": 0.19673416018486023,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.13795223508813462,
+            "rmse": 0.2875324785709381,
+            "cttbp2_prediction": -0.027703721076250076,
+            "cttbp2_percentile": 79.02843601895735
+          },
+          "coassociation": {
+            "spearman": 0.37202872843405155,
+            "rmse": 0.2699502340928841,
+            "cttbp2_prediction": 0.023434053386318158,
+            "cttbp2_percentile": 70.85308056872039
+          },
+          "ridge": {
+            "spearman": 0.37590317396180006,
+            "rmse": 0.20052582025527954,
+            "cttbp2_prediction": 0.2552601099014282,
+            "cttbp2_percentile": 82.22748815165876
+          },
+          "svd_lowrank": {
+            "spearman": 0.3732602857354253,
+            "rmse": 0.20138989388942719,
+            "cttbp2_prediction": 0.28495660424232483,
+            "cttbp2_percentile": 87.44075829383885
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "atrial fibrillation",
+      "raw": {
+        "target": "atrial fibrillation",
+        "status": "ok",
+        "n_evaluated": 458,
+        "n_train": 1802,
+        "best_source": "non-alcoholic fatty liver disease",
+        "best_source_train_rho": 0.4821621621621621,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.25066133211362596,
+            "cttbp2_prediction": 0.29934945702552795,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.020082809337832987,
+            "rmse": 0.3753752112388611,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 95.63318777292577
+          },
+          "coassociation": {
+            "spearman": 0.349036048156712,
+            "rmse": 0.33818404093831705,
+            "cttbp2_prediction": 0.10415167408868356,
+            "cttbp2_percentile": 86.46288209606988
+          },
+          "ridge": {
+            "spearman": 0.36921180353536953,
+            "rmse": 0.22947433590888977,
+            "cttbp2_prediction": 0.33910560607910156,
+            "cttbp2_percentile": 76.2008733624454
+          },
+          "svd_lowrank": {
+            "spearman": 0.36837556053122383,
+            "rmse": 0.23143962025642395,
+            "cttbp2_prediction": 0.347518652677536,
+            "cttbp2_percentile": 79.03930131004367
+          },
+          "attention": {
+            "spearman": 0.3936060516431843,
+            "rmse": 0.22453556954860687,
+            "cttbp2_prediction": 0.4677063524723053,
+            "cttbp2_percentile": 90.17467248908298
+          },
+          "literature_proxy": {
+            "spearman": null,
+            "rmse": 0.3801776547095506,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 100.0
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.25066132822997256,
+            "cttbp2_prediction": 0.2625811696052551,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.11613828797981787,
+            "rmse": 0.3509596288204193,
+            "cttbp2_prediction": -0.010955305770039558,
+            "cttbp2_percentile": 92.13973799126637
+          },
+          "coassociation": {
+            "spearman": 0.3308708552577604,
+            "rmse": 0.3284283438084762,
+            "cttbp2_prediction": 0.021768479579739236,
+            "cttbp2_percentile": 64.41048034934498
+          },
+          "ridge": {
+            "spearman": 0.36113538002950796,
+            "rmse": 0.22988559305667877,
+            "cttbp2_prediction": 0.3015355169773102,
+            "cttbp2_percentile": 76.63755458515283
+          },
+          "svd_lowrank": {
+            "spearman": 0.35788371940388136,
+            "rmse": 0.23196931183338165,
+            "cttbp2_prediction": 0.31219685077667236,
+            "cttbp2_percentile": 79.47598253275109
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "stroke",
+      "raw": {
+        "target": "stroke",
+        "status": "ok",
+        "n_evaluated": 678,
+        "n_train": 2532,
+        "best_source": "coronary artery disease",
+        "best_source_train_rho": 0.48118719255511866,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.17893689684410716,
+            "cttbp2_prediction": 0.21663208305835724,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.16418801057096927,
+            "rmse": 0.25607597827911377,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 79.9410029498525
+          },
+          "coassociation": {
+            "spearman": 0.31606008728716495,
+            "rmse": 0.2374238529718088,
+            "cttbp2_prediction": 0.1110058769554416,
+            "cttbp2_percentile": 88.93805309734513
+          },
+          "ridge": {
+            "spearman": 0.28795530615448267,
+            "rmse": 0.16386397182941437,
+            "cttbp2_prediction": 0.27013033628463745,
+            "cttbp2_percentile": 85.9882005899705
+          },
+          "svd_lowrank": {
+            "spearman": 0.2987966884322968,
+            "rmse": 0.1661538928747177,
+            "cttbp2_prediction": 0.2611989974975586,
+            "cttbp2_percentile": 83.77581120943954
+          },
+          "attention": {
+            "spearman": 0.352764772945494,
+            "rmse": 0.16233448684215546,
+            "cttbp2_prediction": 0.32247182726860046,
+            "cttbp2_percentile": 90.7079646017699
+          },
+          "literature_proxy": {
+            "spearman": null,
+            "rmse": 0.2784848706875153,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 100.0
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.17893689750513594,
+            "cttbp2_prediction": 0.17924456298351288,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.16418801057096927,
+            "rmse": 0.25080788135528564,
+            "cttbp2_prediction": -0.027703721076250076,
+            "cttbp2_percentile": 79.9410029498525
+          },
+          "coassociation": {
+            "spearman": 0.30703221031308536,
+            "rmse": 0.22582409638484569,
+            "cttbp2_prediction": 0.005815922751409972,
+            "cttbp2_percentile": 58.4070796460177
+          },
+          "ridge": {
+            "spearman": 0.28248437569347085,
+            "rmse": 0.16408506035804749,
+            "cttbp2_prediction": 0.22922849655151367,
+            "cttbp2_percentile": 85.69321533923303
+          },
+          "svd_lowrank": {
+            "spearman": 0.2864140363841138,
+            "rmse": 0.16643241047859192,
+            "cttbp2_prediction": 0.22136513888835907,
+            "cttbp2_percentile": 83.6283185840708
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "asthma",
+      "raw": {
+        "target": "asthma",
+        "status": "ok",
+        "n_evaluated": 336,
+        "n_train": 1320,
+        "best_source": "multiple sclerosis",
+        "best_source_train_rho": 0.42665018120435194,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.23764143090975426,
+            "cttbp2_prediction": 0.2534574866294861,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.06903810574879328,
+            "rmse": 0.33554142713546753,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 91.66666666666666
+          },
+          "coassociation": {
+            "spearman": 0.28648202371628617,
+            "rmse": 0.3011141637238925,
+            "cttbp2_prediction": 0.12786277320136724,
+            "cttbp2_percentile": 90.17857142857143
+          },
+          "ridge": {
+            "spearman": 0.3028452313390786,
+            "rmse": 0.21765418350696564,
+            "cttbp2_prediction": 0.25998303294181824,
+            "cttbp2_percentile": 75.0
+          },
+          "svd_lowrank": {
+            "spearman": 0.29681326407982794,
+            "rmse": 0.21763008832931519,
+            "cttbp2_prediction": 0.25659310817718506,
+            "cttbp2_percentile": 75.0
+          },
+          "attention": {
+            "spearman": 0.3169764047040954,
+            "rmse": 0.21681946516036987,
+            "cttbp2_prediction": 0.27840450406074524,
+            "cttbp2_percentile": 77.97619047619048
+          },
+          "literature_proxy": {
+            "spearman": null,
+            "rmse": 0.34601776826808456,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 100.0
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.23764142968132093,
+            "cttbp2_prediction": 0.2306530624628067,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.06903810574879328,
+            "rmse": 0.3258371949195862,
+            "cttbp2_prediction": -0.008534579537808895,
+            "cttbp2_percentile": 91.66666666666666
+          },
+          "coassociation": {
+            "spearman": 0.24096529167127678,
+            "rmse": 0.2996331170495221,
+            "cttbp2_prediction": -0.01583855763424933,
+            "cttbp2_percentile": 30.654761904761905
+          },
+          "ridge": {
+            "spearman": 0.2890625429194786,
+            "rmse": 0.21811223030090332,
+            "cttbp2_prediction": 0.22605547308921814,
+            "cttbp2_percentile": 71.42857142857143
+          },
+          "svd_lowrank": {
+            "spearman": 0.2891913029110603,
+            "rmse": 0.21807944774627686,
+            "cttbp2_prediction": 0.2289065718650818,
+            "cttbp2_percentile": 73.80952380952381
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "rheumatoid arthritis",
+      "raw": {
+        "target": "rheumatoid arthritis",
+        "status": "ok",
+        "n_evaluated": 367,
+        "n_train": 1520,
+        "best_source": "inflammatory bowel disease",
+        "best_source_train_rho": 0.4729301551986963,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.2170606805202317,
+            "cttbp2_prediction": 0.2302444875240326,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.24804044592429522,
+            "rmse": 0.2588174045085907,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 57.49318801089919
+          },
+          "coassociation": {
+            "spearman": 0.3531665223956681,
+            "rmse": 0.2626177769387164,
+            "cttbp2_prediction": 0.0906482711740801,
+            "cttbp2_percentile": 77.3841961852861
+          },
+          "ridge": {
+            "spearman": 0.3761582439718819,
+            "rmse": 0.18817520141601562,
+            "cttbp2_prediction": 0.26306992769241333,
+            "cttbp2_percentile": 75.20435967302453
+          },
+          "svd_lowrank": {
+            "spearman": 0.35327314658644965,
+            "rmse": 0.19210749864578247,
+            "cttbp2_prediction": 0.2691769599914551,
+            "cttbp2_percentile": 76.02179836512262
+          },
+          "attention": {
+            "spearman": 0.38546139458085077,
+            "rmse": 0.1900259554386139,
+            "cttbp2_prediction": 0.3323049545288086,
+            "cttbp2_percentile": 81.47138964577657
+          },
+          "literature_proxy": {
+            "spearman": null,
+            "rmse": 0.3209425774907313,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 100.0
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.21706067696185777,
+            "cttbp2_prediction": 0.20638981461524963,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.24804044592429522,
+            "rmse": 0.25995734333992004,
+            "cttbp2_prediction": -0.027054129168391228,
+            "cttbp2_percentile": 57.49318801089919
+          },
+          "coassociation": {
+            "spearman": 0.34337491865030506,
+            "rmse": 0.25578646127283095,
+            "cttbp2_prediction": -0.0036927080912468086,
+            "cttbp2_percentile": 36.23978201634878
+          },
+          "ridge": {
+            "spearman": 0.3737720968735463,
+            "rmse": 0.18820884823799133,
+            "cttbp2_prediction": 0.23434144258499146,
+            "cttbp2_percentile": 72.47956403269755
+          },
+          "svd_lowrank": {
+            "spearman": 0.3505212765911556,
+            "rmse": 0.19236573576927185,
+            "cttbp2_prediction": 0.2433590590953827,
+            "cttbp2_percentile": 76.02179836512262
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "inflammatory bowel disease",
+      "raw": {
+        "target": "inflammatory bowel disease",
+        "status": "ok",
+        "n_evaluated": 411,
+        "n_train": 1578,
+        "best_source": "Parkinson disease",
+        "best_source_train_rho": 0.5155648362629234,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.22839756547919918,
+            "cttbp2_prediction": 0.25152796506881714,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": -0.015090100724501392,
+            "rmse": 0.34151691198349,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 95.86374695863748
+          },
+          "coassociation": {
+            "spearman": 0.4033302066474301,
+            "rmse": 0.2909285214583778,
+            "cttbp2_prediction": 0.07542218084583717,
+            "cttbp2_percentile": 80.7785888077859
+          },
+          "ridge": {
+            "spearman": 0.4175449063224204,
+            "rmse": 0.19175173342227936,
+            "cttbp2_prediction": 0.17644670605659485,
+            "cttbp2_percentile": 0.0
+          },
+          "svd_lowrank": {
+            "spearman": 0.3828494868383969,
+            "rmse": 0.20313945412635803,
+            "cttbp2_prediction": 0.2381938099861145,
+            "cttbp2_percentile": 62.530413625304135
+          },
+          "attention": {
+            "spearman": 0.4317824705286508,
+            "rmse": 0.19134682416915894,
+            "cttbp2_prediction": 0.2821173369884491,
+            "cttbp2_percentile": 72.74939172749392
+          },
+          "literature_proxy": {
+            "spearman": null,
+            "rmse": 0.3397358089122119,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 100.0
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.22839756504329525,
+            "cttbp2_prediction": 0.22447384893894196,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.3769839645945873,
+            "rmse": 0.254767507314682,
+            "cttbp2_prediction": -0.023854652419686317,
+            "cttbp2_percentile": 62.04379562043796
+          },
+          "coassociation": {
+            "spearman": 0.40257111128362394,
+            "rmse": 0.280279142397314,
+            "cttbp2_prediction": -0.022253304600313557,
+            "cttbp2_percentile": 17.27493917274939
+          },
+          "ridge": {
+            "spearman": 0.4135257599551447,
+            "rmse": 0.19213040173053741,
+            "cttbp2_prediction": 0.14083638787269592,
+            "cttbp2_percentile": 0.0
+          },
+          "svd_lowrank": {
+            "spearman": 0.36414151582476245,
+            "rmse": 0.2049534022808075,
+            "cttbp2_prediction": 0.2103172242641449,
+            "cttbp2_percentile": 62.77372262773723
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "multiple sclerosis",
+      "raw": {
+        "target": "multiple sclerosis",
+        "status": "ok",
+        "n_evaluated": 136,
+        "n_train": 552,
+        "best_source": "asthma",
+        "best_source_train_rho": 0.42665018120435194,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.19719246959307207,
+            "cttbp2_prediction": 0.22683118283748627,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.06714964136564988,
+            "rmse": 0.2969016432762146,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 79.41176470588235
+          },
+          "coassociation": {
+            "spearman": 0.2260703368306925,
+            "rmse": 0.2538057120340945,
+            "cttbp2_prediction": 0.10324257411500368,
+            "cttbp2_percentile": 81.61764705882352
+          },
+          "ridge": {
+            "spearman": 0.22595543693268236,
+            "rmse": 0.1838846206665039,
+            "cttbp2_prediction": 0.24183739721775055,
+            "cttbp2_percentile": 77.20588235294117
+          },
+          "svd_lowrank": {
+            "spearman": 0.2077773155683288,
+            "rmse": 0.18475183844566345,
+            "cttbp2_prediction": 0.21599234640598297,
+            "cttbp2_percentile": 64.70588235294117
+          },
+          "attention": {
+            "spearman": 0.249373822260307,
+            "rmse": 0.1813081055879593,
+            "cttbp2_prediction": 0.2983383536338806,
+            "cttbp2_percentile": 87.5
+          },
+          "literature_proxy": {
+            "spearman": null,
+            "rmse": 0.30318077214494144,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 100.0
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.19719247600971768,
+            "cttbp2_prediction": 0.2182966023683548,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.06714964136564988,
+            "rmse": 0.30521121621131897,
+            "cttbp2_prediction": -0.022804435342550278,
+            "cttbp2_percentile": 79.41176470588235
+          },
+          "coassociation": {
+            "spearman": 0.19418583206607773,
+            "rmse": 0.26283144794058144,
+            "cttbp2_prediction": -0.01893868365269215,
+            "cttbp2_percentile": 30.14705882352941
+          },
+          "ridge": {
+            "spearman": 0.22917086630855216,
+            "rmse": 0.18380767107009888,
+            "cttbp2_prediction": 0.22716575860977173,
+            "cttbp2_percentile": 74.26470588235294
+          },
+          "svd_lowrank": {
+            "spearman": 0.21101734860140328,
+            "rmse": 0.1846683770418167,
+            "cttbp2_prediction": 0.20338164269924164,
+            "cttbp2_percentile": 62.5
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "chronic kidney disease",
+      "raw": {
+        "target": "chronic kidney disease",
+        "status": "ok",
+        "n_evaluated": 214,
+        "n_train": 791,
+        "best_source": "major depressive disorder",
+        "best_source_train_rho": 0.568798325164503,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.22418901403114908,
+            "cttbp2_prediction": 0.24950338900089264,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.11294214300882136,
+            "rmse": 0.34030354022979736,
+            "cttbp2_prediction": 0.8983092904090881,
+            "cttbp2_percentile": 100.0
+          },
+          "coassociation": {
+            "spearman": 0.3119438330749249,
+            "rmse": 0.294425952938369,
+            "cttbp2_prediction": 0.14185102338365416,
+            "cttbp2_percentile": 85.51401869158879
+          },
+          "ridge": {
+            "spearman": 0.2954414757198735,
+            "rmse": 0.20718501508235931,
+            "cttbp2_prediction": 0.2753164768218994,
+            "cttbp2_percentile": 73.36448598130842
+          },
+          "svd_lowrank": {
+            "spearman": 0.2771824790772134,
+            "rmse": 0.20876313745975494,
+            "cttbp2_prediction": 0.2879285216331482,
+            "cttbp2_percentile": 78.50467289719626
+          },
+          "attention": {
+            "spearman": 0.38843593018379846,
+            "rmse": 0.19871850311756134,
+            "cttbp2_prediction": 0.36308375000953674,
+            "cttbp2_percentile": 84.11214953271028
+          },
+          "literature_proxy": {
+            "spearman": null,
+            "rmse": 0.35507325860946554,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 100.0
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.22418902285744696,
+            "cttbp2_prediction": 0.23605118691921234,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.1435519254173158,
+            "rmse": 0.3306613564491272,
+            "cttbp2_prediction": -0.010955305770039558,
+            "cttbp2_percentile": 89.7196261682243
+          },
+          "coassociation": {
+            "spearman": 0.31525720179673516,
+            "rmse": 0.30300989997493866,
+            "cttbp2_prediction": -0.007076772128769106,
+            "cttbp2_percentile": 43.925233644859816
+          },
+          "ridge": {
+            "spearman": 0.28103662196700185,
+            "rmse": 0.2074972689151764,
+            "cttbp2_prediction": 0.2513577938079834,
+            "cttbp2_percentile": 70.56074766355141
+          },
+          "svd_lowrank": {
+            "spearman": 0.2656349060170692,
+            "rmse": 0.20930086076259613,
+            "cttbp2_prediction": 0.2670840919017792,
+            "cttbp2_percentile": 76.63551401869158
+          }
+        },
+        "status": "ok"
+      }
+    },
+    {
+      "target": "type 1 diabetes mellitus",
+      "raw": {
+        "target": "type 1 diabetes mellitus",
+        "status": "ok",
+        "n_evaluated": 193,
+        "n_train": 736,
+        "best_source": "chronic kidney disease",
+        "best_source_train_rho": 0.568278679863337,
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.21767978839480923,
+            "cttbp2_prediction": 0.2183767557144165,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.18248560976920714,
+            "rmse": 0.2914239764213562,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 88.60103626943005
+          },
+          "coassociation": {
+            "spearman": 0.3339668741157994,
+            "rmse": 0.25105625694119477,
+            "cttbp2_prediction": 0.11138193462155893,
+            "cttbp2_percentile": 78.23834196891191
+          },
+          "ridge": {
+            "spearman": 0.35223380582765645,
+            "rmse": 0.1831083446741104,
+            "cttbp2_prediction": 0.2820572853088379,
+            "cttbp2_percentile": 80.82901554404145
+          },
+          "svd_lowrank": {
+            "spearman": 0.34524801543172506,
+            "rmse": 0.18614709377288818,
+            "cttbp2_prediction": 0.3110727071762085,
+            "cttbp2_percentile": 84.4559585492228
+          },
+          "attention": {
+            "spearman": 0.35801645322572856,
+            "rmse": 0.18261457979679108,
+            "cttbp2_prediction": 0.3287877142429352,
+            "cttbp2_percentile": 80.31088082901555
+          },
+          "literature_proxy": {
+            "spearman": null,
+            "rmse": 0.3172931538460218,
+            "cttbp2_prediction": 0.0,
+            "cttbp2_percentile": 100.0
+          }
+        },
+        "cttbp2_true": 0.0
+      },
+      "debiased": {
+        "mode": "literature_debiased",
+        "methods": {
+          "global_mean": {
+            "spearman": null,
+            "rmse": 0.2176797810749331,
+            "cttbp2_prediction": 0.2074214518070221,
+            "cttbp2_percentile": 100.0
+          },
+          "best_single_source": {
+            "spearman": 0.18248560976920714,
+            "rmse": 0.2930460274219513,
+            "cttbp2_prediction": -0.013452197425067425,
+            "cttbp2_percentile": 88.60103626943005
+          },
+          "coassociation": {
+            "spearman": 0.31829834564649034,
+            "rmse": 0.2538675786166513,
+            "cttbp2_prediction": 0.0014014132616717283,
+            "cttbp2_percentile": 40.41450777202073
+          },
+          "ridge": {
+            "spearman": 0.3623064843706438,
+            "rmse": 0.18312110006809235,
+            "cttbp2_prediction": 0.26003411412239075,
+            "cttbp2_percentile": 77.720207253886
+          },
+          "svd_lowrank": {
+            "spearman": 0.34946143002818353,
+            "rmse": 0.1864519864320755,
+            "cttbp2_prediction": 0.29624152183532715,
+            "cttbp2_percentile": 83.41968911917098
+          }
+        },
+        "status": "ok"
+      }
+    }
+  ]
+}

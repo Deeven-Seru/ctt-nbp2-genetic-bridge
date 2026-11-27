@@ -1,0 +1,131 @@
+{
+  "gene": "CTTNBP2",
+  "primary_pair": {
+    "raw": {
+      "n_genes": 530,
+      "score": 0.7371312693609333,
+      "rank": 1,
+      "percentile": 100.0,
+      "empirical_p": 0.1744,
+      "null_max_mean": 0.6704747440546517,
+      "null_max_q95": 0.7984375063816884
+    },
+    "literature_debiased": {
+      "n_genes": 530,
+      "score": 0.6546893009783754,
+      "rank": 1,
+      "percentile": 100.0,
+      "empirical_p": 0.0673,
+      "null_max_mean": 0.5620053487092717,
+      "null_max_q95": 0.6615858162594994
+    }
+  },
+  "all_pairs": [
+    {
+      "a": "type 2 diabetes mellitus",
+      "b": "major depressive disorder",
+      "n": 530,
+      "raw_percentile": 100.0,
+      "debiased_percentile": 100.0
+    }
+  ],
+  "summary": {
+    "n_pairs": 1,
+    "mean_raw_percentile": 100.0,
+    "mean_debiased_percentile": 100.0,
+    "pairs_raw_ge_99": 1,
+    "pairs_debiased_ge_99": 1
+  },
+  "literature_genetic_correlation": [
+    {
+      "disease": "Alzheimer disease",
+      "n": 12877,
+      "spearman_literature_genetic": -0.11860430398691449
+    },
+    {
+      "disease": "type 2 diabetes mellitus",
+      "n": 10015,
+      "spearman_literature_genetic": -0.24592935105330432
+    },
+    {
+      "disease": "non-alcoholic fatty liver disease",
+      "n": 5746,
+      "spearman_literature_genetic": -0.18329220836789906
+    },
+    {
+      "disease": "major depressive disorder",
+      "n": 6590,
+      "spearman_literature_genetic": -0.31805861951842807
+    },
+    {
+      "disease": "Parkinson disease",
+      "n": 8806,
+      "spearman_literature_genetic": -0.019855521264059525
+    },
+    {
+      "disease": "obesity",
+      "n": 10250,
+      "spearman_literature_genetic": -0.19830234481099016
+    },
+    {
+      "disease": "schizophrenia",
+      "n": 1831,
+      "spearman_literature_genetic": null
+    },
+    {
+      "disease": "bipolar disorder",
+      "n": 951,
+      "spearman_literature_genetic": null
+    },
+    {
+      "disease": "coronary artery disease",
+      "n": 1903,
+      "spearman_literature_genetic": null
+    },
+    {
+      "disease": "hypertension",
+      "n": 4232,
+      "spearman_literature_genetic": null
+    },
+    {
+      "disease": "atrial fibrillation",
+      "n": 2260,
+      "spearman_literature_genetic": null
+    },
+    {
+      "disease": "stroke",
+      "n": 3210,
+      "spearman_literature_genetic": null
+    },
+    {
+      "disease": "asthma",
+      "n": 1656,
+      "spearman_literature_genetic": null
+    },
+    {
+      "disease": "rheumatoid arthritis",
+      "n": 1887,
+      "spearman_literature_genetic": null
+    },
+    {
+      "disease": "inflammatory bowel disease",
+      "n": 1989,
+      "spearman_literature_genetic": null
+    },
+    {
+      "disease": "multiple sclerosis",
+      "n": 688,
+      "spearman_literature_genetic": null
+    },
+    {
+      "disease": "chronic kidney disease",
+      "n": 1005,
+      "spearman_literature_genetic": null
+    },
+    {
+      "disease": "type 1 diabetes mellitus",
+      "n": 929,
+      "spearman_literature_genetic": null
+    }
+  ]
+}
