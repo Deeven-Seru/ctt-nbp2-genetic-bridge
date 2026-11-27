@@ -1,0 +1,159 @@
+{
+  "T2D": [
+    {
+      "variant": "7_117870567_C_T",
+      "chr": "7",
+      "pos": 117870567,
+      "mantissa": 2.2801716327667236,
+      "exponent": -10,
+      "beta": 0.007073498334424604,
+      "study": "GCST006867"
+    },
+    {
+      "variant": "7_117870567_C_T",
+      "chr": "7",
+      "pos": 117870567,
+      "mantissa": 6,
+      "exponent": -11,
+      "beta": null,
+      "study": "GCST90492734"
+    },
+    {
+      "variant": "7_117855613_C_A",
+      "chr": "7",
+      "pos": 117855613,
+      "mantissa": 8,
+      "exponent": -10,
+      "beta": 0.0318,
+      "study": "GCST010555"
+    },
+    {
+      "variant": "7_117855613_C_A",
+      "chr": "7",
+      "pos": 117855613,
+      "mantissa": 1,
+      "exponent": -8,
+      "beta": 0.03922071315328133,
+      "study": "GCST009379"
+    },
+    {
+      "variant": "7_117911909_C_A",
+      "chr": "7",
+      "pos": 117911909,
+      "mantissa": 5,
+      "exponent": -14,
+      "beta": null,
+      "study": "GCST90624673"
+    }
+  ],
+  "MDD": [
+    {
+      "variant": "7_117862520_C_T",
+      "chr": "7",
+      "pos": 117862520,
+      "mantissa": 5,
+      "exponent": -22,
+      "beta": 0.02078253918252841,
+      "study": "GCST007342"
+    },
+    {
+      "variant": "7_117873610_C_G",
+      "chr": "7",
+      "pos": 117873610,
+      "mantissa": 9,
+      "exponent": -13,
+      "beta": null,
+      "study": "GCST90020227"
+    },
+    {
+      "variant": "7_117846880_A_T",
+      "chr": "7",
+      "pos": 117846880,
+      "mantissa": 6,
+      "exponent": -11,
+      "beta": null,
+      "study": "GCST90449002"
+    },
+    {
+      "variant": "7_117862520_C_T",
+      "chr": "7",
+      "pos": 117862520,
+      "mantissa": 6,
+      "exponent": -11,
+      "beta": -0.0194,
+      "study": "GCST90239706"
+    },
+    {
+      "variant": "7_117882902_G_T",
+      "chr": "7",
+      "pos": 117882902,
+      "mantissa": 4,
+      "exponent": -9,
+      "beta": -0.029737376,
+      "study": "GCST90449009"
+    },
+    {
+      "variant": "7_117986950_C_G",
+      "chr": "7",
+      "pos": 117986950,
+      "mantissa": 7,
+      "exponent": -10,
+      "beta": null,
+      "study": "GCST90328131"
+    },
+    {
+      "variant": "7_117927522_T_C",
+      "chr": "7",
+      "pos": 117927522,
+      "mantissa": 2,
+      "exponent": -11,
+      "beta": 0.0187955,
+      "study": "GCST90319327"
+    },
+    {
+      "variant": "7_117911909_C_A",
+      "chr": "7",
+      "pos": 117911909,
+      "mantissa": 5,
+      "exponent": -14,
+      "beta": null,
+      "study": "GCST90624673"
+    },
+    {
+      "variant": "7_117985545_C_T",
+      "chr": "7",
+      "pos": 117985545,
+      "mantissa": 6,
+      "exponent": -9,
+      "beta": 0.024501354,
+      "study": "GCST012090"
+    },
+    {
+      "variant": "7_117895224_T_C",
+      "chr": "7",
+      "pos": 117895224,
+      "mantissa": 1,
+      "exponent": -8,
+      "beta": 0.030489689,
+      "study": "GCST90449006"
+    },
+    {
+      "variant": "7_117960370_T_C",
+      "chr": "7",
+      "pos": 117960370,
+      "mantissa": 1.9520349502563477,
+      "exponent": -9,
+      "beta": 0.008150120462026848,
+      "study": "GCST005902"
+    },
+    {
+      "variant": "7_117947833_G_A",
+      "chr": "7",
+      "pos": 117947833,
+      "mantissa": 8,
+      "exponent": -10,
+      "beta": 0.028253425,
+      "study": "GCST90449008"
+    }
+  ]
+}

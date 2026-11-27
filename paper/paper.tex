@@ -1,0 +1,295 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{url}
+
+\title{Divergent causal variants converge on \emph{CTTNBP2} in type 2 diabetes and major depressive disorder: \\
+       A raw-summary-statistic colocalization study}
+
+\author{Deeven Seru\textsuperscript{1}}
+\date{November 27, 2026}
+
+\begin{document}
+\sloppy
+\maketitle
+
+\begin{center}
+\textsuperscript{1}Independent researcher \quad $\cdot$ \quad
+Email: \url{deevenseru11@gmail.com}
+\end{center}
+
+\vspace{0.4em}
+\noindent\textbf{Preprint --- not peer reviewed.}
+
+\begin{abstract}
+Metabolic dysfunction and mood disorders co-occur more often than chance, but the genetic architecture
+of that co-occurrence remains unresolved. I previously reported a gene-level convergence at
+\emph{CTTNBP2} (chr7q31.2) between type 2 diabetes (T2D) and major depressive disorder (MDD) using
+public Open Targets associations. Here I subject that claim to formal adjudication using raw,
+per-variant GWAS summary statistics. Across 55{,}125 Open Targets associations the cross-domain
+enrichment was extreme (exact $p=7.9\times10^{-81}$ at the top 2{,}000 shared genes; Benjamini--Hochberg
+$q=1.3\times10^{-28}$ for T2D--MDD), and independent cohorts supported locus-level convergence
+(4 single-trait T2D cohorts, 11 single-trait MDD cohorts; 6 and 16 independent studies in GWAS Catalog
+after excluding the multi-trait deposit \texttt{GCST90624673}). Canonical approximate-Bayes-factor
+colocalization on raw DIAGRAM T2D (\texttt{GCST006867}) and MDD (\texttt{GCST005902}) summary statistics
+showed that MDD and the \emph{CTTNBP2} adipose eQTL share a causal variant (PPH4 $=0.942$), whereas T2D
+and MDD do \emph{not} (PPH4 $=0.310$; PPH3 $=0.688$). T2D showed only suggestive colocalization with the
+adipose eQTL (PPH4 $=0.715$) and none with the fibroblast eQTL (PPH4 $=0.011$). An independent FinnGen
+R12 cohort did not reach genome-wide significance at any tested variant. The shared-allele version of
+the hypothesis is rejected; a gene-level convergence with a depression-specific regulatory mechanism
+is supported. This is a target-discovery lead, not clinical replication.
+\end{abstract}
+
+\section{Introduction}
+
+Type 2 diabetes and major depressive disorder are both highly polygenic and frequently comorbid.
+Identifying shared genetic loci is attractive because a gene that both diseases depend on could, in
+principle, be a higher-value therapeutic target than a gene linked to only one. The danger in such
+analyses is conflating three different claims: (i) two traits show statistically similar associations
+near the same gene, (ii) the associations arise from the same causal variant, and (iii) that variant
+is causally relevant to disease in humans. Only the middle claim is directly testable from summary
+statistics; the third requires functional and clinical work.
+
+\emph{CTTNBP2} encodes cortactin-binding protein 2, a regulator of actin dynamics with roles in
+neuronal morphology. Earlier work in this project identified \emph{CTTNBP2} as a top-ranked bridge
+between metabolic and brain/mood traits in Open Targets data and found no prior title/abstract
+reports linking the gene to T2D or depression in a strict Europe PMC search. That discovery was
+internal to one curated resource. The present study asks whether the finding survives contact with
+raw public summary statistics and, crucially, whether the two diseases share one causal variant or
+two distinct ones.
+
+\section{Methods}
+
+\subsection{Discovery and internal falsification}
+
+Primary associations were pulled from the Open Targets Genetics API for six diseases: Alzheimer's
+disease, T2D, non-alcoholic fatty liver disease, MDD, Parkinson's disease and obesity, yielding
+55{,}125 associations. A 12-disease background panel was used as a null set. Genetic and literature
+similarity matrices were constructed; significance of cross-domain convergence was assessed by an
+exact hypergeometric test over gene-rank thresholds, by 10{,}000 permutations, by a threshold sweep,
+and by comparison against an 18-disease empirical panel. Multiple testing was controlled with the
+Benjamini--Hochberg procedure. Novelty was checked by strict title/abstract queries to Europe PMC.
+
+\subsection{External locus validation}
+
+Associations were retrieved directly from the GWAS Catalog v2 REST API for T2D ($n=9{,}635$) and MDD
+($n=4{,}461$) and filtered to the \emph{CTTNBP2} window. The multi-trait deposit \texttt{GCST90624673}
+was excluded from all independent-cohort counts because its cross-trait design can manufacture
+apparent pleiotropy. GTEx v8 single-tissue eQTL and fine-mapping data were queried through the GTEx
+API; linkage disequilibrium between lead variants was obtained from the same resource. FinnGen R12
+variant-level summary endpoints provided an independent clinical cohort.
+
+\subsection{Raw summary statistics and colocalization}
+
+Full T2D summary statistics were obtained from the DIAGRAM/Xue et al.\ deposit
+\texttt{GCST006867} (\url{https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006867/})
+and restricted to chr7:117.15--117.85 Mb (GRCh37), giving 1{,}069 variants. Full harmonised MDD
+statistics came from \texttt{GCST005902}
+(\url{https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST005001-GCST006000/GCST005902/harmonised/})
+and were restricted to chr7:117.6--118.1 Mb (GRCh38), giving 1{,}004 variants. GTEx v8 supplied 119
+cis eQTL pairs for \emph{CTTNBP2} in subcutaneous adipose and 656 in cultured fibroblasts. Where a
+standard error was not deposited directly, it was reconstructed from the two-sided z-score implied
+by the reported p-value, $se=|\beta|/z$ with $z=\Phi^{-1}(1-p/2)$.
+
+For each shared rsID, the approximate Bayes factor was computed as
+
+\begin{equation}
+ \mathrm{ABF}_i =
+ \frac{se_i}{\sqrt{V+se_i^{2}}}
+ \exp\!\left(\frac{V\beta_i^{2}}{2se_i^{2}(V+se_i^{2})}\right),
+\end{equation}
+
+with prior effect variance $V=0.15$. Let $S_1=\sum_i \mathrm{ABF}_{1i}$,
+$S_2=\sum_i \mathrm{ABF}_{2i}$ and $S_{12}=\sum_i \mathrm{ABF}_{1i}\mathrm{ABF}_{2i}$. With priors
+$p_1=p_2=10^{-4}$ and $p_{12}=10^{-5}$, the unnormalised hypothesis terms are
+$H_3=p_1p_2(S_1S_2-S_{12})$ (two distinct causal variants) and $H_4=p_{12}S_{12}$ (one shared
+causal variant), normalised by $Z=1+p_1S_1+p_2S_2+H_3+H_4$. This is the canonical
+Giambartolomei/Wallace ``combine.abf'' formulation. The decision threshold was PPH4 $>0.8$.
+The engine was validated on simulated data with a known shared causal variant and a known pair of
+distinct variants; sensitivity was assessed over $V\in\{0.05,0.15,0.30,0.50\}$.
+
+\section{Results}
+
+\subsection{Internal convergence}
+
+The cross-domain signal survived every internal stress test (Table~\ref{tab:internal}). At the top
+2{,}000 shared genes the exact hypergeometric $p$ was $7.9\times10^{-81}$; the empirical permutation
+test hit its $10^{-4}$ floor; an 18-disease panel yielded 7 observed bridge genes against 0.74
+expected ($p=1.3\times10^{-5}$); and the T2D--MDD pair remained significant after Benjamini--Hochberg
+correction ($q=1.3\times10^{-28}$).
+
+\begin{table}[ht]
+\centering
+\caption{Internal falsification tests.}
+\label{tab:internal}
+\small
+\begin{tabular}{p{0.24\textwidth} p{0.43\textwidth} p{0.25\textwidth}}
+\toprule
+Test & Method & Result \\
+\midrule
+Domain convergence & Exact hypergeometric, $N=100$--$2{,}000$ & $p=7.9\times10^{-81}$ at $N=2{,}000$ \\
+Permutation null & 10{,}000 draws & $p=1\times10^{-4}$ (floor) \\
+Empirical background & 18-disease panel & 0.74 expected, 7 observed; $p=1.3\times10^{-5}$ \\
+Independent cohorts & Distinct GWAS study IDs & 4 T2D, 11 MDD \\
+Multiple testing & Benjamini--Hochberg & $q=1.3\times10^{-28}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{External locus validation}
+
+GWAS Catalog contained 6 independent T2D studies and 16 independent MDD studies at \emph{CTTNBP2}
+after excluding the multi-trait deposit. The T2D lead \texttt{rs13239186} (chr7:117870567) reached
+$p=2.7\times10^{-10}$ in the raw DIAGRAM file; the MDD lead \texttt{rs7807677} (chr7:117862520) reached
+$p=1.7\times10^{-8}$ in \texttt{GCST005902} and $p=5\times10^{-22}$ in the larger \texttt{GCST007342}
+deposit. The MDD allele was a \emph{CTTNBP2} eQTL in eight GTEx tissues, strongest in adipose
+subcutaneous ($p=1.9\times10^{-10}$); no brain eQTL was detected. In the adipose credible set the
+MDD lead had PIP $=0.056$, with the top variant \texttt{chr7\_117872878\_A\_G\_b38} at PIP $=0.307$.
+LD between the T2D and MDD leads was $r^2=0.333$: related, but not identical.
+
+FinnGen R12 tested 12 locus variants. None reached genome-wide significance. The T2D lead gave
+$p=0.00204$ and the MDD lead $p=0.04216$; effect directions matched the discovery betas nominally.
+This is a directional lead, not replication.
+
+\begin{table}[ht]
+\centering
+\caption{External validation summary.}
+\label{tab:external}
+\small
+\begin{tabular}{p{0.21\textwidth} p{0.40\textwidth} p{0.31\textwidth}}
+\toprule
+Source & Test & Result \\
+\midrule
+GWAS Catalog & Independent studies at locus & 6 T2D, 16 MDD \\
+GTEx v8 & \texttt{rs7807677} \emph{CTTNBP2} eQTL & 8 tissues; adipose $p=1.9\times10^{-10}$; no brain eQTL \\
+GTEx v8 & Adipose credible set & MDD lead PIP $=0.056$; top PIP $=0.307$ \\
+GTEx v8 & LD between leads & $r^2=0.333$ \\
+FinnGen R12 & Clinical replication & 0/12 variants genome-wide significant \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Formal colocalization}
+
+The engine passed both simulation controls (shared-variant PPH4 $=1.000$; distinct-variant
+PPH3 $=1.000$). On real data, the decisive comparisons were unambiguous (Table~\ref{tab:coloc}).
+MDD and the adipose \emph{CTTNBP2} eQTL colocalized at PPH4 $=0.9419$. T2D and MDD did not:
+PPH4 $=0.3095$, with PPH3 $=0.6883$ favouring two distinct causal variants. T2D showed suggestive
+but sub-threshold colocalization with the adipose eQTL (PPH4 $=0.7152$) and no support in fibroblasts
+(PPH4 $=0.0112$). Cross-trait p-values corroborate the conclusion: \texttt{rs13239186} is
+$p=2.7\times10^{-10}$ in T2D but only $1.5\times10^{-6}$ in MDD, while \texttt{rs7807677} is
+$p=1.7\times10^{-8}$ in MDD but $1.9\times10^{-5}$ in T2D. No single variant is genome-wide
+significant in both traits.
+
+Posterior probabilities were stable across the prior-variance grid: PPH4 ranged from 0.9416--0.9421
+(MDD--adipose), 0.7039--0.7218 (T2D--adipose), 0.0112--0.0114 (T2D--fibroblast), and
+0.3089--0.3100 (T2D--MDD).
+
+\begin{table}[ht]
+\centering
+\caption{Canonical Bayesian colocalization on raw summary statistics. PPH3 denotes two distinct
+causal variants; PPH4 denotes one shared causal variant. Threshold: PPH4 $>0.8$.}
+\label{tab:coloc}
+\setlength{\tabcolsep}{4pt}
+\footnotesize
+\begin{tabular}{p{0.34\textwidth} p{0.12\textwidth} p{0.10\textwidth} p{0.10\textwidth} p{0.23\textwidth}}
+\toprule
+Pair & Shared rsIDs & PPH3 & PPH4 & Call \\
+\midrule
+MDD vs GTEx adipose eQTL & 113 & 0.0577 & 0.9419 & Colocalized \\
+T2D vs GTEx adipose eQTL & 108 & 0.2657 & 0.7152 & Suggestive only \\
+T2D vs GTEx fibroblast eQTL & 375 & 0.9885 & 0.0112 & Not colocalized \\
+T2D vs MDD & 664 & 0.6883 & 0.3095 & Not colocalized \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Discussion}
+
+The strongest claim supported by these data is mechanistic and specific: the depression-associated
+signal at \emph{CTTNBP2} and the adipose eQTL that changes \emph{CTTNBP2} expression are the same
+causal variant. That is a testable biological statement, not merely a correlation between two
+summary-statistic columns. The claim that T2D and MDD share one causal base pair is rejected, and the
+earlier suggestion that the T2D allele acts through a fibroblast eQTL is not supported.
+
+What remains is gene-level convergence. Two diseases with independent, genome-wide significant
+signals in the same locus, one with a clean regulatory mechanism, is a different kind of lead from a
+single shared SNP. For target discovery it may be more useful: a node that both diseases depend on,
+with a named variant for the depression side, gives experimentalists a defined starting point.
+
+Several limitations constrain interpretation. First, GTEx inputs were API-returned cis pairs rather
+than a complete fine-mapping posterior, and their standard errors were reconstructed from p-values;
+eQTL colocalization should therefore be treated as exploratory. Second, the T2D file reports effect
+sizes to four decimals, which mildly limits precision. Third, the strongest eQTL is in adipose, not
+brain; no brain eQTL was detected in GTEx v8, so the route from a peripheral regulatory effect to mood
+phenotypes is unresolved. Fourth, FinnGen did not replicate the disease effects at genome-wide
+significance. Fifth, all effect sizes are small, and MDD is highly polygenic; this locus explains a
+tiny fraction of risk. Finally, colocalization is a statistical statement about shared causal
+variants, not proof of biological causality. Functional work in human adipose and neural cells,
+followed by clinical replication, is required before any therapeutic inference.
+
+\section{Conclusion}
+
+Raw-summary-statistic colocalization supports a depression-specific regulatory mechanism at
+\emph{CTTNBP2} and rejects the single-shared-variant model of T2D--MDD overlap. The result is a
+falsifiable, gene-level lead for follow-up, not a validated drug target or a clinical biomarker.
+Reporting the negative result is part of the finding.
+
+\section{Data and code availability}
+
+All data are public and sourced as described in the Methods. Code, executed notebooks, locus inputs
+and the colocalization engine are available at
+\url{https://github.com/Deeven-Seru/ctt-nbp2-genetic-bridge}. The 129 MB raw T2D summary-statistic
+file is excluded from the repository because of GitHub's file-size limit; re-download commands are in
+\texttt{data/README.md}. The colocalization table can be regenerated with
+\texttt{PYTHONPATH=src python -m cttnbp2.cli}.
+
+\section{Author contributions and declarations}
+
+Deeven Seru designed the study, acquired and analysed the data, implemented the software, and wrote
+the manuscript. No external funding was received. The author declares no competing interests.
+
+\section{Acknowledgements}
+
+The author thanks the GWAS Catalog, Open Targets, GTEx and FinnGen consortia for making their data
+publicly available, and the maintainers of the \texttt{coloc} project for the canonical formulation
+used here.
+
+\begin{thebibliography}{99}
+
+\bibitem{giambartolomei2014} Giambartolomei C, Vukcevic D, Schadt EE, Franke L, Hingorani AD, Wallace C, Plagnol V.
+Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.
+\emph{PLoS Genetics}. 2014;10(4):e1004284.
+
+\bibitem{gtex2020} GTEx Consortium. The GTEx Consortium atlas of genetic regulatory effects across human tissues.
+\emph{Science}. 2020;369(6509):1312--1320.
+
+\bibitem{xue2018} Xue A et al. Genome-wide association analysis of type 2 diabetes in a large meta-analysis.
+\emph{Nature Communications}. 2018. GWAS Catalog accession \texttt{GCST006867}.
+
+\bibitem{gwas005902} GWAS Catalog. Study \texttt{GCST005902}, depression, UK Biobank.
+\url{https://www.ebi.ac.uk/gwas/studies/GCST005902}.
+
+\bibitem{gwas006867} GWAS Catalog. Study \texttt{GCST006867}, type 2 diabetes.
+\url{https://www.ebi.ac.uk/gwas/studies/GCST006867}.
+
+\bibitem{finnGen} FinnGen. R12 summary statistics.
+\url{https://r12.finngen.fi}.
+
+\bibitem{opentargets} Open Targets Genetics.
+\url{https://genetics.opentargets.org}.
+
+\bibitem{bh1995} Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful
+approach to multiple testing. \emph{Journal of the Royal Statistical Society B}. 1995;57(1):289--300.
+
+\bibitem{europepmc} Europe PMC.
+\url{https://europepmc.org}.
+
+\end{thebibliography}
+
+\end{document}

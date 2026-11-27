@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cttnbp2-genetic-bridge"
+version = "0.1.0"
+description = "Reproducible analysis of shared genetic architecture between type 2 diabetes and major depressive disorder at CTTNBP2"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Deeven Seru", email = "deevenseru11@gmail.com" }
+]
+keywords = ["genetics", "GWAS", "colocalization", "CTTNBP2", "depression", "type 2 diabetes"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+]
+
+[project.optional-dependencies]
+dev = [
+  "nbformat",
+  "nbconvert",
+  "ipykernel",
+  "matplotlib",
+  "pytest",
+]
+
+[project.urls]
+Homepage = "https://github.com/Deeven-Seru/ctt-nbp2-genetic-bridge"
+Repository = "https://github.com/Deeven-Seru/ctt-nbp2-genetic-bridge"
+
+[project.scripts]
+cttnbp2-coloc = "cttnbp2.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.unittest]
+start-dir = "tests"

@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# Raw full-summary-statistic deposit: 129 MB, exceeds GitHub's file-size limit.
+# Re-download instructions are in data/README.md.
+data/GCST006867_T2D_full.gz
+
+# Tectonic build artifacts
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/build/

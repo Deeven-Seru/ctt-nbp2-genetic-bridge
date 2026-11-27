@@ -1,0 +1,1305 @@
+{
+  "T2D": [
+    {
+      "association_id": 227880665,
+      "risk_frequency": "0.25",
+      "pvalue_description": "",
+      "pvalue_mantissa": 4,
+      "pvalue_exponent": -8,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.02-0.04]",
+      "beta": "0.03 unit increase",
+      "p_value": 4e-08,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0005148",
+          "efo_trait": "type 2 diabetes mellitus"
+        }
+      ],
+      "reported_trait": [
+        "Type 2 diabetes"
+      ],
+      "accession_id": "GCST90854295",
+      "locations": [
+        "7:117855613"
+      ],
+      "mapped_genes": [
+        "CTTNBP2"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "42816531",
+      "first_author": "Saito K",
+      "ci_lower": 0.02,
+      "ci_upper": 0.04,
+      "snp_effect_allele": [
+        "rs6976111-C"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs6976111",
+          "effect_allele": "C"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/227880665"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/227880665/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs6976111"
+        }
+      }
+    },
+    {
+      "association_id": 189886178,
+      "risk_frequency": "NR",
+      "pvalue_description": "",
+      "pvalue_mantissa": 5,
+      "pvalue_exponent": -14,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "-",
+      "beta": "-",
+      "p_value": 5e-14,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0005148",
+          "efo_trait": "type 2 diabetes mellitus"
+        },
+        {
+          "efo_id": "MONDO_0007743",
+          "efo_trait": "attention deficit-hyperactivity disorder"
+        },
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Type 2 diabetes and Attention deficit hiperactivty disorder or Major depressive disorder"
+      ],
+      "accession_id": "GCST90624673",
+      "locations": [
+        "7:117911909"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "36738649",
+      "first_author": "Ding H",
+      "snp_effect_allele": [
+        "rs6466631-?"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs6466631",
+          "effect_allele": "?"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/189886178"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/189886178/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs6466631"
+        }
+      }
+    },
+    {
+      "association_id": 164633694,
+      "risk_frequency": "0.25765",
+      "pvalue_description": "",
+      "pvalue_mantissa": 6,
+      "pvalue_exponent": -11,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "-",
+      "beta": "-",
+      "p_value": 6e-11,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0005148",
+          "efo_trait": "type 2 diabetes mellitus"
+        }
+      ],
+      "reported_trait": [
+        "Type 2 diabetes"
+      ],
+      "accession_id": "GCST90492734",
+      "locations": [
+        "7:117870567"
+      ],
+      "mapped_genes": [
+        "CTTNBP2"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "38374256",
+      "first_author": "Suzuki K",
+      "snp_effect_allele": [
+        "rs13239186-T"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs13239186",
+          "effect_allele": "T"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/164633694"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/164633694/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs13239186"
+        }
+      }
+    },
+    {
+      "association_id": 62204093,
+      "risk_frequency": "0.6933",
+      "pvalue_description": "",
+      "pvalue_mantissa": 8,
+      "pvalue_exponent": -10,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.022-0.042]",
+      "beta": "0.0318 unit decrease",
+      "p_value": 8e-10,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0005148",
+          "efo_trait": "type 2 diabetes mellitus"
+        }
+      ],
+      "reported_trait": [
+        "Type 2 diabetes"
+      ],
+      "accession_id": "GCST010555",
+      "locations": [
+        "7:117855613"
+      ],
+      "mapped_genes": [
+        "CTTNBP2"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "32541925",
+      "first_author": "Vujkovic M",
+      "ci_lower": 0.022,
+      "ci_upper": 0.042,
+      "snp_effect_allele": [
+        "rs6976111-C"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs6976111",
+          "effect_allele": "C"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/62204093"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/62204093/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs6976111"
+        }
+      }
+    },
+    {
+      "association_id": 62180824,
+      "risk_frequency": "0.7218",
+      "pvalue_description": "",
+      "pvalue_mantissa": 2,
+      "pvalue_exponent": -8,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.017-0.035]",
+      "beta": "0.0258 unit decrease",
+      "p_value": 2e-08,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0005148",
+          "efo_trait": "type 2 diabetes mellitus"
+        }
+      ],
+      "reported_trait": [
+        "Type 2 diabetes"
+      ],
+      "accession_id": "GCST010557",
+      "locations": [
+        "7:117855613"
+      ],
+      "mapped_genes": [
+        "CTTNBP2"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "32541925",
+      "first_author": "Vujkovic M",
+      "ci_lower": 0.017,
+      "ci_upper": 0.035,
+      "snp_effect_allele": [
+        "rs6976111-C"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs6976111",
+          "effect_allele": "C"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/62180824"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/62180824/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs6976111"
+        }
+      }
+    },
+    {
+      "association_id": 55298681,
+      "risk_frequency": "0.3127",
+      "pvalue_description": "",
+      "pvalue_mantissa": 1,
+      "pvalue_exponent": -8,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[1.03-1.06]",
+      "or_per_copy_num": 1.04,
+      "or_value": "1.04",
+      "beta": "-",
+      "p_value": 1e-08,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0005148",
+          "efo_trait": "type 2 diabetes mellitus"
+        }
+      ],
+      "reported_trait": [
+        "Type 2 diabetes"
+      ],
+      "accession_id": "GCST009379",
+      "locations": [
+        "7:117855613"
+      ],
+      "mapped_genes": [
+        "CTTNBP2"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "30297969",
+      "first_author": "Mahajan A",
+      "ci_lower": 1.03,
+      "ci_upper": 1.06,
+      "snp_effect_allele": [
+        "rs6976111-A"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs6976111",
+          "effect_allele": "A"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/55298681"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/55298681/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs6976111"
+        }
+      }
+    },
+    {
+      "association_id": 34841783,
+      "risk_frequency": "0.302028595537338",
+      "pvalue_description": "",
+      "pvalue_mantissa": 3,
+      "pvalue_exponent": -10,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.037-0.071]",
+      "beta": "0.0539 unit increase",
+      "p_value": 3e-10,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0005148",
+          "efo_trait": "type 2 diabetes mellitus"
+        }
+      ],
+      "reported_trait": [
+        "Type 2 diabetes"
+      ],
+      "accession_id": "GCST006867",
+      "locations": [
+        "7:117870567"
+      ],
+      "mapped_genes": [
+        "CTTNBP2"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "30054458",
+      "first_author": "Xue A",
+      "ci_lower": 0.037,
+      "ci_upper": 0.071,
+      "snp_effect_allele": [
+        "rs13239186-T"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs13239186",
+          "effect_allele": "T"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/34841783"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/34841783/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs13239186"
+        }
+      }
+    }
+  ],
+  "MDD": [
+    {
+      "association_id": 189886178,
+      "risk_frequency": "NR",
+      "pvalue_description": "",
+      "pvalue_mantissa": 5,
+      "pvalue_exponent": -14,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "-",
+      "beta": "-",
+      "p_value": 5e-14,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0005148",
+          "efo_trait": "type 2 diabetes mellitus"
+        },
+        {
+          "efo_id": "MONDO_0007743",
+          "efo_trait": "attention deficit-hyperactivity disorder"
+        },
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Type 2 diabetes and Attention deficit hiperactivty disorder or Major depressive disorder"
+      ],
+      "accession_id": "GCST90624673",
+      "locations": [
+        "7:117911909"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "36738649",
+      "first_author": "Ding H",
+      "snp_effect_allele": [
+        "rs6466631-?"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs6466631",
+          "effect_allele": "?"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/189886178"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/189886178/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs6466631"
+        }
+      }
+    },
+    {
+      "association_id": 188005266,
+      "risk_frequency": "NR",
+      "pvalue_description": "",
+      "pvalue_mantissa": 7,
+      "pvalue_exponent": -9,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "-",
+      "beta": "0.0159 decrease",
+      "p_value": 7.000000000000001e-09,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0004985",
+          "efo_trait": "bipolar disorder"
+        },
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Bipolar disorder vs major depressive disorder (ordinary least squares (OLS))"
+      ],
+      "accession_id": "GCST90016607",
+      "locations": [
+        "7:117939275"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "33686288",
+      "first_author": "Peyrot WJ",
+      "snp_effect_allele": [
+        "rs1024432-?"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs1024432",
+          "effect_allele": "?"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/188005266"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/188005266/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs1024432"
+        }
+      }
+    },
+    {
+      "association_id": 135079311,
+      "risk_frequency": "NR",
+      "pvalue_description": "",
+      "pvalue_mantissa": 4,
+      "pvalue_exponent": -9,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.02-0.04]",
+      "beta": "0.029737376 unit decrease",
+      "p_value": 4e-09,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Lifetime major depressive disorder (MTAG)"
+      ],
+      "accession_id": "GCST90449009",
+      "locations": [
+        "7:117882902"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "37985818",
+      "first_author": "Dahl A",
+      "ci_lower": 0.02,
+      "ci_upper": 0.04,
+      "snp_effect_allele": [
+        "rs10242758-?"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs10242758",
+          "effect_allele": "?"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/135079311"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/135079311/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs10242758"
+        }
+      }
+    },
+    {
+      "association_id": 135079149,
+      "risk_frequency": "NR",
+      "pvalue_description": "",
+      "pvalue_mantissa": 8,
+      "pvalue_exponent": -10,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.019-0.037]",
+      "beta": "0.028253425 unit increase",
+      "p_value": 8e-10,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Lifetime major depressive disorder (MTAG)"
+      ],
+      "accession_id": "GCST90449008",
+      "locations": [
+        "7:117947833"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "37985818",
+      "first_author": "Dahl A",
+      "ci_lower": 0.019,
+      "ci_upper": 0.037,
+      "snp_effect_allele": [
+        "rs34729439-?"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs34729439",
+          "effect_allele": "?"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/135079149"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/135079149/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs34729439"
+        }
+      }
+    },
+    {
+      "association_id": 135078603,
+      "risk_frequency": "NR",
+      "pvalue_description": "",
+      "pvalue_mantissa": 6,
+      "pvalue_exponent": -11,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.012-0.022]",
+      "beta": "0.0168245 unit increase",
+      "p_value": 6e-11,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Lifetime major depressive disorder (AutoComplete Impute and observed)"
+      ],
+      "accession_id": "GCST90449002",
+      "locations": [
+        "7:117846880"
+      ],
+      "mapped_genes": [
+        "CTTNBP2"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "37985818",
+      "first_author": "Dahl A",
+      "ci_lower": 0.012,
+      "ci_upper": 0.022,
+      "snp_effect_allele": [
+        "rs6466627-?"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs6466627",
+          "effect_allele": "?"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/135078603"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/135078603/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs6466627"
+        }
+      }
+    },
+    {
+      "association_id": 135078891,
+      "risk_frequency": "NR",
+      "pvalue_description": "",
+      "pvalue_mantissa": 1,
+      "pvalue_exponent": -8,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.02-0.041]",
+      "beta": "0.030489689 unit increase",
+      "p_value": 1e-08,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Lifetime major depressive disorder (MTAG)"
+      ],
+      "accession_id": "GCST90449006",
+      "locations": [
+        "7:117895224"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "37985818",
+      "first_author": "Dahl A",
+      "ci_lower": 0.02,
+      "ci_upper": 0.041,
+      "snp_effect_allele": [
+        "rs6952555-?"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs6952555",
+          "effect_allele": "?"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/135078891"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/135078891/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs6952555"
+        }
+      }
+    },
+    {
+      "association_id": 131084298,
+      "risk_frequency": "0.6158",
+      "pvalue_description": "",
+      "pvalue_mantissa": 7,
+      "pvalue_exponent": -10,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.014-0.026]",
+      "beta": "0.0199 unit decrease",
+      "p_value": 7.000000000000001e-10,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Major depressive disorder (broad)"
+      ],
+      "accession_id": "GCST90328131",
+      "locations": [
+        "7:117986950"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "38177345",
+      "first_author": "Meng X",
+      "ci_lower": 0.014,
+      "ci_upper": 0.026,
+      "snp_effect_allele": [
+        "rs17568511-C"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs17568511",
+          "effect_allele": "C"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/131084298"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/131084298/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs17568511"
+        }
+      }
+    },
+    {
+      "association_id": 119955949,
+      "risk_frequency": "0.47875",
+      "pvalue_description": "",
+      "pvalue_mantissa": 2,
+      "pvalue_exponent": -11,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.013-0.024]",
+      "beta": "0.0187955 unit decrease",
+      "p_value": 2e-11,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Depression"
+      ],
+      "accession_id": "GCST90319327",
+      "locations": [
+        "7:117927522"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "37464041",
+      "first_author": "Als TD",
+      "ci_lower": 0.013,
+      "ci_upper": 0.024,
+      "snp_effect_allele": [
+        "rs1548461-T"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs1548461",
+          "effect_allele": "T"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/119955949"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/119955949/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs1548461"
+        }
+      }
+    },
+    {
+      "association_id": 106760965,
+      "risk_frequency": "NR",
+      "pvalue_description": "",
+      "pvalue_mantissa": 6,
+      "pvalue_exponent": -6,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.0046-0.0116]",
+      "beta": "0.0081313 unit increase",
+      "p_value": 6e-06,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Depression (broad)"
+      ],
+      "accession_id": "GCST90281045",
+      "locations": [
+        "7:117988501"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "36750733",
+      "first_author": "Silveira PP",
+      "ci_lower": 0.0046,
+      "ci_upper": 0.0116,
+      "snp_effect_allele": [
+        "rs10282032-?"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs10282032",
+          "effect_allele": "?"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/106760965"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/106760965/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs10282032"
+        }
+      }
+    },
+    {
+      "association_id": 106760806,
+      "risk_frequency": "NR",
+      "pvalue_description": "",
+      "pvalue_mantissa": 3,
+      "pvalue_exponent": -7,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.0041-0.0092]",
+      "beta": "0.0066795 unit increase",
+      "p_value": 3e-07,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Depression (broad)"
+      ],
+      "accession_id": "GCST90281043",
+      "locations": [
+        "7:117984319"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "36750733",
+      "first_author": "Silveira PP",
+      "ci_lower": 0.0041,
+      "ci_upper": 0.0092,
+      "snp_effect_allele": [
+        "rs10264984-?"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs10264984",
+          "effect_allele": "?"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/106760806"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/106760806/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs10264984"
+        }
+      }
+    },
+    {
+      "association_id": 101661372,
+      "risk_frequency": "NR",
+      "pvalue_description": "",
+      "pvalue_mantissa": 6,
+      "pvalue_exponent": -11,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "-",
+      "beta": "0.0194 unit decrease",
+      "p_value": 6e-11,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Depression"
+      ],
+      "accession_id": "GCST90239706",
+      "locations": [
+        "7:117862520"
+      ],
+      "mapped_genes": [
+        "CTTNBP2"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "34924174",
+      "first_author": "Mitchell BL",
+      "snp_effect_allele": [
+        "rs7807677-?"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs7807677",
+          "effect_allele": "?"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/101661372"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/101661372/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs7807677"
+        }
+      }
+    },
+    {
+      "association_id": 101044620,
+      "risk_frequency": "0.3239",
+      "pvalue_description": "",
+      "pvalue_mantissa": 2,
+      "pvalue_exponent": -8,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.0056-0.0115]",
+      "beta": "0.0085177 unit decrease",
+      "p_value": 2e-08,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Depression"
+      ],
+      "accession_id": "GCST90058037",
+      "locations": [
+        "7:117857757"
+      ],
+      "mapped_genes": [
+        "CTTNBP2"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "34586374",
+      "first_author": "Giannakopoulou O",
+      "ci_lower": 0.0056,
+      "ci_upper": 0.0115,
+      "snp_effect_allele": [
+        "rs2402267-A"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs2402267",
+          "effect_allele": "A"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/101044620"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/101044620/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs2402267"
+        }
+      }
+    },
+    {
+      "association_id": 90520130,
+      "risk_frequency": "NR",
+      "pvalue_description": "",
+      "pvalue_mantissa": 9,
+      "pvalue_exponent": -13,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "-",
+      "beta": "0.0193 unit decrease",
+      "p_value": 9e-13,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Major depressive disorder"
+      ],
+      "accession_id": "GCST90020227",
+      "locations": [
+        "7:117873610"
+      ],
+      "mapped_genes": [
+        "CTTNBP2"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "34045744",
+      "first_author": "Levey DF",
+      "snp_effect_allele": [
+        "rs7809993-?"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs7809993",
+          "effect_allele": "?"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/90520130"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/90520130/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs7809993"
+        }
+      }
+    },
+    {
+      "association_id": 64732915,
+      "risk_frequency": "0.4118",
+      "pvalue_description": "",
+      "pvalue_mantissa": 6,
+      "pvalue_exponent": -9,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.016-0.033]",
+      "beta": "0.024501354 unit increase",
+      "p_value": 6.000000000000001e-09,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Major depressive disorder (MTAG)"
+      ],
+      "accession_id": "GCST012090",
+      "locations": [
+        "7:117985545"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "33479212",
+      "first_author": "Yao X",
+      "ci_lower": 0.016,
+      "ci_upper": 0.033,
+      "snp_effect_allele": [
+        "rs150346963-T"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs150346963",
+          "effect_allele": "T"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/64732915"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/64732915/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs150346963"
+        }
+      }
+    },
+    {
+      "association_id": 41136171,
+      "risk_frequency": "0.5505",
+      "pvalue_description": "",
+      "pvalue_mantissa": 5,
+      "pvalue_exponent": -22,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[1.017-1.026]",
+      "or_per_copy_num": 1.021,
+      "or_value": "1.021",
+      "beta": "-",
+      "p_value": 5.0000000000000005e-22,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Depression"
+      ],
+      "accession_id": "GCST007342",
+      "locations": [
+        "7:117862520"
+      ],
+      "mapped_genes": [
+        "CTTNBP2"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "30718901",
+      "first_author": "Howard DM",
+      "ci_lower": 1.017,
+      "ci_upper": 1.026,
+      "snp_effect_allele": [
+        "rs7807677-T"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs7807677",
+          "effect_allele": "T"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/41136171"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/41136171/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs7807677"
+        }
+      }
+    },
+    {
+      "association_id": 30548021,
+      "risk_frequency": "0.4094",
+      "pvalue_description": "",
+      "pvalue_mantissa": 2,
+      "pvalue_exponent": -9,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[0.0048-0.0096]",
+      "beta": "0.0072 unit increase",
+      "p_value": 2e-09,
+      "efo_traits": [
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Depression (broad)"
+      ],
+      "accession_id": "GCST005902",
+      "locations": [
+        "7:117960370"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "29662059",
+      "first_author": "Howard DM",
+      "ci_lower": 0.0048,
+      "ci_upper": 0.0096,
+      "snp_effect_allele": [
+        "rs2402273-C"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs2402273",
+          "effect_allele": "C"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/30548021"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/30548021/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs2402273"
+        }
+      }
+    },
+    {
+      "association_id": 17547360,
+      "risk_frequency": "NR",
+      "pvalue_description": "",
+      "pvalue_mantissa": 9,
+      "pvalue_exponent": -8,
+      "multi_snp_haplotype": false,
+      "snp_interaction": false,
+      "range": "[NR]",
+      "beta": "5.3463354 z score decrease",
+      "p_value": 9e-08,
+      "efo_traits": [
+        {
+          "efo_id": "EFO_0007006",
+          "efo_trait": "depressive symptom measurement"
+        },
+        {
+          "efo_id": "MONDO_0002009",
+          "efo_trait": "major depressive disorder"
+        }
+      ],
+      "reported_trait": [
+        "Depression"
+      ],
+      "accession_id": "GCST003769",
+      "locations": [
+        "7:117883655"
+      ],
+      "mapped_genes": [
+        "CTTNBP2",
+        "LSM8"
+      ],
+      "bg_efo_traits": [],
+      "pubmed_id": "27089181",
+      "first_author": "Okbay A",
+      "snp_effect_allele": [
+        "rs10233018-A"
+      ],
+      "snp_allele": [
+        {
+          "rs_id": "rs10233018",
+          "effect_allele": "A"
+        }
+      ],
+      "_links": {
+        "self": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/17547360"
+        },
+        "loci": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/17547360/loci"
+        },
+        "snp": {
+          "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs10233018"
+        }
+      }
+    }
+  ]
+}

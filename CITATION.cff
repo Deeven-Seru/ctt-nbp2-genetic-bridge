@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this analysis or code, please cite Deeven Seru (2026)."
+title: "Divergent causal variants converge on CTTNBP2 in type 2 diabetes and major depressive disorder"
+type: article
+authors:
+  - family-names: Seru
+    given-names: Deeven
+    email: deevenseru11@gmail.com
+version: 0.1.0
+date-released: "2026-11-27"
+url: "https://github.com/Deeven-Seru/ctt-nbp2-genetic-bridge"
+repository-code: "https://github.com/Deeven-Seru/ctt-nbp2-genetic-bridge"
+license: MIT
+abstract: >-
+  Public-data analysis of shared genetic architecture between type 2 diabetes
+  and major depressive disorder, including internal falsification, external
+  locus validation, and canonical Bayesian colocalization on raw GWAS summary
+  statistics. Preprint; not peer reviewed.
+keywords:
+  - genetics
+  - GWAS
+  - colocalization
+  - CTTNBP2
+  - depression
+  - type 2 diabetes
+preferred-citation:
+  type: article
+  title: "Divergent causal variants converge on CTTNBP2 in type 2 diabetes and major depressive disorder"
+  authors:
+    - family-names: Seru
+      given-names: Deeven
+      email: deevenseru11@gmail.com
+  year: 2026
+  url: "https://github.com/Deeven-Seru/ctt-nbp2-genetic-bridge/blob/main/paper/paper.pdf"
+  notes: "Preprint; not peer reviewed."
